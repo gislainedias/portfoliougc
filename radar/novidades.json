@@ -1,6 +1,357 @@
 {
- "atualizado_em": "2026-12-04T17:49:26.828Z",
+ "atualizado_em": "2026-12-05T17:51:19.509Z",
  "itens": [
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "taça das favelas",
+   "link": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/curitiba-sedia-decisoes-da-taca-das-favelas-com-transmissao-da-rpc-15311048.ghtml",
+   "fonte": "G1",
+   "pub": "2026-12-05T17:30:00.000Z",
+   "resumo": "200+ buscas · Curitiba sedia decisões da Taça das Favelas com transmissão da RPC",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "playstation store",
+   "link": "https://www.estadao.com.br/tecmundo/voxel/the-witcher-3-remastered-e-mais-jogos-de-xbox-com-ate-90-off-aproveite/",
+   "fonte": "Estadão",
+   "pub": "2026-12-05T17:30:00.000Z",
+   "resumo": "200+ buscas · The Witcher 3 Remastered e mais jogos de Xbox com até 90% OFF; aproveite",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "inter de milão",
+   "link": "https://www.gazetaesportiva.com/campeonatos/serie-a/frosinone-x-inter-de-milao-veja-provaveis-escalacoes-e-onde-assistir/",
+   "fonte": "Gazeta Esportiva",
+   "pub": "2026-12-05T17:20:00.000Z",
+   "resumo": "1000+ buscas · Frosinone x Inter de Milão: veja prováveis escalações e onde assistir",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "grand theft auto",
+   "link": "https://nypost.com/2026/12/05/us-news/nyc-uncle-jacks-steakhouse-cashes-in-on-gta-6-frenzy/",
+   "fonte": "New York Post",
+   "pub": "2026-12-05T17:20:00.000Z",
+   "resumo": "2000+ buscas · NYC steakhouse cashes in on Grand Theft Auto 6 craze with game-inspired menu",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "hecher sosa",
+   "link": "https://sports.yahoo.com/mma/articles/abdul-hussein-vs-hecher-sosa-162326231.html",
+   "fonte": "Yahoo Sports",
+   "pub": "2026-12-05T17:20:00.000Z",
+   "resumo": "500+ buscas · Abdul Hussein vs. Hecher Sosa prediction, odds, pick for UFC Saudi Arabia",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "billie holiday",
+   "link": "https://www.nytimes.com/2026/12/04/arts/music/trump-billie-holiday-pardon.html",
+   "fonte": "The New York Times",
+   "pub": "2026-12-05T17:20:00.000Z",
+   "resumo": "100+ buscas · A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "andrés gómez",
+   "link": "https://ge.globo.com/video/gol-de-andres-gomez-foi-escolhido-por-votacao-popular-como-o-mais-bonito-do-brasileirao-15306683.ghtml",
+   "fonte": "ge",
+   "pub": "2026-12-05T17:20:00.000Z",
+   "resumo": "100+ buscas · Gol de Andrés Gómez foi escolhido por votação popular como o mais bonito do Brasileirão",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "ceará sporting club",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/05/melk-aciona-ceara-na-justica-e-pede-rescisao-por-salarios-atrasados.ghtml",
+   "fonte": "ge",
+   "pub": "2026-12-05T17:10:00.000Z",
+   "resumo": "200+ buscas · Melk aciona Ceará na Justiça e pede rescisão por salários atrasados",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "gabriel santos",
+   "link": "https://news.bet365.com/en-gb/article/ufc-what-time-does-luke-riley-fight-tonight-and-how-to-watch/2026113013325198367",
+   "fonte": "news.bet365.com",
+   "pub": "2026-12-05T17:10:00.000Z",
+   "resumo": "100+ buscas · What time does Luke Riley fight tonight and how to watch?",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Em alta no Brasil",
+   "titulo": "classificações de aston villa x crystal palace",
+   "link": "https://www.bbc.com/sport/football/live/crjwj9gj7yqyt",
+   "fonte": "BBC",
+   "pub": "2026-12-05T17:00:00.000Z",
+   "resumo": "5000+ buscas · Aston Villa 3-3 Crystal Palace: Villa come from 3-0 down to rescue a draw",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "TikTok",
+   "titulo": "Emily Kinney, de The Walking Dead, confirma participação em GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3dLVlI4QjlrRG45VXV3bGVDMmNJX1NSWDlMbEcxVmJZclFFMkVIWW9ENjlNTmFPQ1JhZy1sNDRva2lvbmJHTFExRW5hVmpiN2V3VzJNN09qbTU5T2ZUMUx5ZXFHSWJiZWl3MFAxQVBLMlN1dU4zdEpWZDNhbzNiRG9XaHZ0SVpjQ0xjdklqZUVuQQ?oc=5",
+   "fonte": "Eurogamer.pt",
+   "pub": "2026-12-05T16:00:40.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Lily Allen: como a cantora se tornou um ícone de moda e beleza",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlJrcGxIYUZoS2Rhd2Z4eDc1cU80MHNReGpESS00UUV1SGt5MVBzWXkwTE9ndmRyWnVXVnFhQ2RlZmFUeS0xY2hwUmExVlM3RDdaallTRXhXdDBId1hMd29jeGd6djdnU0FJbWFzSTVqUktwT1JQT21iTE1BTEpSdDhkME5nYUJDVDJXNWRKQUhWNVRGZ1ZvRFFQTjcwWWpYUWfSAacBQVVfeXFMTnBoTWVKQWRmdm9CQW5YRVRvTGRmRlZMNHM0TElGS00yc1VoazByMkFhczZuclBSYTBHamp2Y1UtYzhKTTNPNVdZdHg2RENoSlI4SnJ1YXlZeDN5RVpPTDluR3k1SEltR2JKQTBjR3M3RWZlZUpnc01FcWRYdUpONl9wRERVN3NlNVlNa1JzQVdnMzNTQ0p6WnpsUjI4Y1ZIY0VfNmU5SGc?oc=5",
+   "fonte": "UOL",
+   "pub": "2026-12-05T16:00:22.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "Nova IA do Instagram promete revelar quem deixou de seguir você",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPejd0aTE0UUVmNzBGa1NoMFZNRU80SkYtUmR0Wkt4aXpNWm9UZy04ZEFZWlI1VEdpQ0dZcmJTUHNWa3VqMFNWeGlaaUpyYWhhY3drMUs3Y3dNY19HVUc5M1FSYWg3UzViN09tZV81clppaERDaXh2azNHeldZX1BlMktiVUhLOUtBQnZGRndadlQ4TjdDeTNNSk5vSm4yM2lyV09lQVYzRE1wbkZ1dHkyMXBIUmE4RlowZVlLRXAwTDdXbUFUS2c?oc=5",
+   "fonte": "A Gazeta do Acre",
+   "pub": "2026-12-05T16:00:17.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Criadores e UGC",
+   "titulo": "'Especialistas do TikTok e Instagram': CVM prepara regulamentação dos influenciadores financeiros para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXRYQ0dMY1pXTy1KWTY0dnBLc0wzUzJ6NmRJYnpSQmNjXzZ6TnlGVUstejJKUGt1S1JsNENvUjIyQkx5RXNObjRNYVVJM3Y1My1MYW1XUVV5c1pIdDlROUhQczZDcXBhV043UXRBMTl3YXA2bjFHcTBuMFVLeHZqTnU0eVpQM3hm?oc=5",
+   "fonte": "BitNotícias",
+   "pub": "2026-12-05T10:10:26.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Criadores e UGC",
+   "titulo": "IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUFfMWtrT0c0Z0d3YWNxRS1XLVZGZmpyUlZRTDR5SHhYN0E1Y190QlpPc0Y5TDNINVpFcS1DaWg3TGhaQUJxTVZmSmZVa2V5NVlOSENSVjNDcHlUakJVSldjbTNLMXp6NlhMUFlrSWg0TVllcHZyYWozdnRUc3dlUHl1b9IBiAFBVV95cUxQV2lGNmMyYlpiYkZfMzlZSjcybFh4UzZObjhEeTQybUtjZTljUnpGVG5tajg0eGNjVThmXzVKWk4yM2ZOWXJiTHpfc3otcjdTaGhYOFpMM1BxdE1YcE9LcElSNE9QUC1hSldQQkhPLWMxMEZpWTJSRGZiVWlZTWlPVUxmWGZpOU9K?oc=5",
+   "fonte": "InfoMoney",
+   "pub": "2026-12-05T09:00:00.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Tecnologia e apps",
+   "titulo": "Reskinning: entenda como a IA copia vídeos reais e troca quem aparece neles",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1hHZzJMOWstSG9lTE5sS1VNTy16QTNQaVpCUV9RNnRwck92bXRDVzVWdjdZMXJQQXJWUV9fN1h6MDdVUjBGYVNSNkRHaUZ1cDhxOFM1U1JEWFN4U2dSOWlCSWtDdHgtajQ4S3hpWkNRWUtLS2VUTmVWTmxQMDNaR0dHSVRHVXEzSHVIM2VBMUEyUEM1ZmpZUnlFcExOSG11SnBIMmVFcGQ0SmN1Y3haZVhON2FyUHE5RHJXdXFpX3lMcGJVN3drN0FyVmlQLWRfOW1QV0s5VlBwRkdMaTdNLWtB0gHiAUFVX3lxTE1HWEdnMkw5ay1Ib2VMTmxLVU1PLXpBM1BpWkJRX1E2dHByT3ZtdENXNVZ2N1kxclBBclZRX183WHowN1VSMEZhU1I2REdpRnVwOHE4UzVTUkRYU3hTZ1I5aUJJa0N0eC1qNDhLeGlaQ1FZS0tLZVROZVZObFAwM1pHR0dJVEdVcTNIdUgzZUExQTJQQzVmallSeUVwTE5IbXVKcEgyZUVwZDRKY3VjeFplWE43YXJQcTlEcld1cWlfeUxwYlU3d2s3QXJWaVAtZF85bVBXSzlWUHBGR0xpN00ta0E?oc=5",
+   "fonte": "TechTudo",
+   "pub": "2026-12-05T05:00:01.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "IA da Meta revela quem não te segue de volta no Instagram; saiba como usar o recurso",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaElMaTB5dkpXYXhtSUpBNWZ4YjFGQWc4aXViZ3pUbmRmaW1lMlo4Z2NMTHdDVFQ5QTcyUWs3OXlIV1FmdkhzSFZUSnhtWWdKOGkyY0NmeEkwZTdXVk5KVXlzYzlxdVJsaFdtV1d5a0NRdWFfOERKUFM0ZDRVbjJmZDVKTzlBTnp6cE9PQmhfNTFneUdCbjhHUmpHSlRPNGNNSUk2Sms4R2VCUnpxODRjbHZvTkN0MWs1b253X00wYk9WdTJoNkNGV014OTNHQnBPbFBmRlotSFpvM0JUWkNCRWVEc05pMHB5ZzI2V3FVbWkwWTF2TG1CVnppS0k1Mzg?oc=5",
+   "fonte": "GZH",
+   "pub": "2026-12-05T02:45:02.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "BAZAAR WEEKLY: As novidades da semana",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2JKcFVYanlJazRMdGhYVlJMUkJBVFBFeFVHY1hWNmJBRDhTNFhvVEZGQTZyUUNzc2JHTEZ5X25yN1N6YnpOaGl6R2NkTHJ4Umd5enB2dnJnTUs2aGZsV3ctaUJBcGkwTlNfNEY5dmxXeWNHMGxZR05HdXVjZkFhYkVhNl_SAYoBQVVfeXFMTTBvSDJMX3lUTW5RRXFCZ283NXZHdl9fcWh4dmRpN3BBVTBicVg3TUFyOXFFdFZ5LXEzNDV0bzNreS11RXFCVm44YTlnd2hQNFRIcDBfc1o2S3l1ZS10RTNKU1BhMDZBTURiNFRLemVtelk5X1JVTDdHa1o3LWhCQy01eS1jd0xNN1VB?oc=5",
+   "fonte": "UOL",
+   "pub": "2026-12-05T02:26:15.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "Google revela quais celulares Samsung receberão novo recurso do Android 17",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3BwZEY0NllBOEhONUVKTm5PQmZHbWJoM0luYVZjMVFMUFRBak8yT3ZFTE9KOXlLdS1CQlpobF9KbUVCTEJ0ZUo0SnFydWN3U2Z0a3pTckJMNWtpa0JwMVA4YWdmR0hhVlVUZ21wRWt5aWFXRUdBSExpcUV0WVVYSmRmc29KRGV2ZnQzTDRyZWZZMmc0WnZaLUMtNGJndHVmWW1pVE5Nb0lONy1LNGZUVG5pY0piNzFJalpFYw?oc=5",
+   "fonte": "Oficina da Net",
+   "pub": "2026-12-05T02:01:01.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "TikTok",
+   "titulo": "TikTok revela assuntos que mais fizeram sucesso em 2026; veja rankings",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LMDNFMWQ1TS1ha2tTYkd3ZjEwVFlZOExIZmkzYk0zRUNsMW1obFBLLVRNRWE5WDE5N21pbWVHX0oxRV9FYjNLTkJJMVdxRkh3QzZqbjVUSF9nbTRCZzJLUEc0R2otUXlpQ29nR2taQXd4cVJCQ1RMYTl3?oc=5",
+   "fonte": "ICL Notícias",
+   "pub": "2026-12-04T23:02:45.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Brad Pitt surge com Ines de Ramon em Paris após doença e fim de disputa judicial com Angelina Jolie",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZG1Ub1EyZ2w0bjJzSWxfTXVpMGVHRTRHcWVEdUhYblNWRzM2R0pacUhGbVRiQ1ptX3ZveklkbnZWcnpTNTZpMFJiaUtVZ2kzZkpYWWlfTkVCWXRfazZONEpXVFM3aXMyTUxSeVFTUjJjVTgtbldqM3VYS2xQbmpldkJ6Z21meVFuWHNIYXg4WGM1UzRGYXVWZ0ljNHh6R1ZCa2RSVi1fdm5QbjhvMHd6eFdkZGVrbDdnYmkySE5MSnFFX1pjS1ZJWnVudXNrOUJuUUV5TWIxdEdNNGR2QWxsWFpXaGU1Tkp1MmRvTzZ4WdIB_gFBVV95cUxOLUFWbjlZSVd4UjFLN2NlMHRkSDhwSjRabnJzOFBSMW83cjEtZnMzX3B2ODkySEd4M2FHbjdwZ2RDTUZDRnQ1VDE2ZzZJc3VCanQzaGw3dW1PcEJ0MFNkV2cwM3dFRWc4ZUpUc3NaMFdQeG9oVVRlNzRQYk9MTHRtSHhzVnpVRmJ3TVhyVE9aU1FOcUFWa2RzRXVjSjRoY1ZheU1xY1JXWnNyaTBuVVdPeUttMWUtNW9XMHkzM05NZ0ZucUpxQXNsMVBkdHp6eU5tODNfaTBVY1NnMnV5NjBLYy1uN0g2STkwdHZUSnlUVGFocmN6V2ljV0NsdnN2UQ?oc=5",
+   "fonte": "Globo",
+   "pub": "2026-12-04T22:15:13.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "O verão como inspiração: marcas apostam em novidades que acompanham a estação",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGZWRkF4WWN6Q3lfZ1VBemxrTWFMYWktdzBseVlsSElKZldqeFZ2Nml1QVl4WkxrcE9wUW5PN0RzQk1jQk1YS0pHN2UyMmdpSjR5Z2R2Y05WSTRQNzlWNHJlYU04eklpSHM4NHNValZ1VmljV19ocndFN1loVjhqRktyRnhCUkxNZ1poN1dkczc1S0ZZTWEzLTBHMmFxUkpoTmpUd3NMS08wSWlxRjE4ZUdzRE81YldmSVdsaWIzSHpLVk50UDdZNk9uY1JIcF9DdllUVG9MS0zSAecBQVVfeXFMUGtrOTEtTW9qTE04Y2ZfX0FKYVR1UEppMWJaal9DZGZ5THdQb3VUV0QwNkdQRko3dEstUzlNMjJxRnYwWlppS0d4RzBlNEhXVm9qUmt2bGM3UWJiU3c1Qjhsa3FMc2lNbG1nQUEzNUVINlduREdIZTQzTDJndll2Yk9kQjV3V2xuQ0hkcHl2YXY1QUpSblFpMmxoSVlxdzdjNzI5MnBsbzZ0aE92SUR6ZU9jRTRzOUIya2hoN2JyOE1ZWmdKWU94Y1djdEpMRUVBc1hEc1lWRXVKLVlkQ3VLOE9FWWQ1WWhR?oc=5",
+   "fonte": "Extra online",
+   "pub": "2026-12-04T21:43:32.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Tecnologia e apps",
+   "titulo": "Agente de IA Muse chega ao Brasil e identifica quem não retribui follow",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY0RVa2NvckR5bTF6OVJDSk1sZU1oM05odHladzUyM2xiSE1sam1LRVN4VEFTOWI3RVZfY3doZmxocUN4eWFxZWFIWXF0YkltZWhaeTJUdF9tR1ZzQUxKcUFGN1RFUDRlTktNa1MzX2FhdG1DR2t6MTdUTjRQTHZpb0ZqRlZPa1BSeWVNNHV5c21sQzZpLXVyZ3hib1NCLUVPT3FQeElPRnpyVlVrZUhjY3NFOFZuMXIwbjdmZ1F5Skw1Z9IBwgFBVV95cUxPY0RVa2NvckR5bTF6OVJDSk1sZU1oM05odHladzUyM2xiSE1sam1LRVN4VEFTOWI3RVZfY3doZmxocUN4eWFxZWFIWXF0YkltZWhaeTJUdF9tR1ZzQUxKcUFGN1RFUDRlTktNa1MzX2FhdG1DR2t6MTdUTjRQTHZpb0ZqRlZPa1BSeWVNNHV5c21sQzZpLXVyZ3hib1NCLUVPT3FQeElPRnpyVlVrZUhjY3NFOFZuMXIwbjdmZ1F5Skw1Zw?oc=5",
+   "fonte": "Diário de São Paulo",
+   "pub": "2026-12-04T21:42:53.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "TikTok",
+   "titulo": "Youtuber com 3 milhões de inscritos reage a vídeos de buracos em Várzea Grande: ‘Parece que caiu um meteoro’",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ2FtMkxmdnJISEppYTAtZ1J0RHduWE1wd3dtXzE5LU1pR1FPRU1LR09FVTE4QmJ3R2dmZzlveGtyd0tRMC1sc0oxb1hHLWtuTFc4TV9MZ0hfd3ZzX09tRG16TGluX0dWSHRMQnN4RUR2UDAxamtUNks3X3FEeFVIa05neW9kdUNlaXhyZk1oT096NDhFRXNWeGRNMGxJeDMwZmpiT0U0OG9FcnIxQnJ5b2l5c1VtdjlWN0xXcDlNOV8zMkRtc1VnNnFoOHVVUGhOeVBDd1k1bDJHRm1Db1FrQXJLaDhXZFoxSEE?oc=5",
+   "fonte": "O Bom da Notícia",
+   "pub": "2026-12-04T21:40:00.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Kim Kardashian ironiza polêmica e lança novo calendário do Advento da Skims após críticas",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlRWU2xDczNSU0hybmZEazVSb2VnemNJNDZJdEVUeXJHOEtoV3Z2YnJDbXZkNFpJWEVmWHFsdF9uZVItUWw1Tk5keEtOWUZqT05FdnNMMnBKUDNQQWEyNTdYUmFxRER4UEc0d0dzR2Rkb0psYzk4Z1NWN0RPQmNzRE5ja2haQ0JqM0Zvci1Id0NtZGhLc2tvZ0ZoVThnREVjTmNRVVJUM1c3aUhTU3N1UFg0eHA4cENkSkctcEJERkJDcUpueG5xX1VLUm5xV2NaNlFmZXdsUVVLOGFKd2E2WGdB0gHwAUFVX3lxTE9LSzRmRkFjTHlJSlZtWTdiczJZSW1RZUQxeS00alBueEh5dU5yRFRYck93SVJ2NEl6c1BZUE9iaDlqTDd0aUhTUGhyOFZ5ZGJUaUxOM2NPbmtpbHhtUzRlZE1hOEVQNlgyU3VjOEVOV2hfazY1QzlmMk83VWxOLWFpQk11YzJwQjlMcjJicndWcVlkSzZscTJlbEo0a01jLXE1WFEteUt6dnVFRVJzekE3dkNIMnNQYzZRdnBRR3l2XzRWSGN4Vnp2NGtGY0s1S3c2Mi1kTk85Q1VtZWFDTHdzUFktWktnRVVOY09uWWIwSw?oc=5",
+   "fonte": "Globo",
+   "pub": "2026-12-04T21:34:25.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "TikTok",
+   "titulo": "Retrospectiva TikTok: veja o que fez sucesso em 2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR1VOR2xHbWhLbHJDV1Roa1VMckNIRDBpeXZHeUt3Q0tIY1RqT0s2QXRLVE11MVhvZm9RS2JGZUpUemFzOUh5dDA4OHM0N3p5NWNMc3B1aHk5YzQ1N1NDRElBNE1XRERfQnFpQWZ5VDZBY3RUWDVnSmN1WXU4T1NUSnhuck9VSmo5WXNZZkcxMkEtQ01YQVZZdQ?oc=5",
+   "fonte": "SBT News",
+   "pub": "2026-12-04T21:17:29.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "TikTok",
+   "titulo": "O que é \"looksmaxxing\", trend estética que pode ameaçar a saúde de jovens",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYjcxZkVvdkZFczEzZHplMmw5QVRTX2tfbWtYYjZxbjNZejlUNEdzS1NHdFl3TmFmNWZHZ0dlcVl4aGhEekJTazFIcHZfOHhmOEdBbXRKb3lWeFJtQ1ZvdUVMWHIxWVlDLWxuejM0SF9KWmJBY2ZOeUxfUUhHUmxpejUxc0lLdFNIRGZkVU5qZXEwcVI5QXJIQll4RGNwaXc1WVRwcEVfWW5ZaGJfUkVtWmhYQi0tR1XSAbcBQVVfeXFMTmI3MWZFb3ZGRXMxM2R6ZTJsOUFUU19rX21rWGI2cW4zWXo5VDRHc0tTR3RZd05hZjVmR2dHZXFZeGhoRHpCU2sxSHB2Xzh4ZjhHQW10Sm95VnhSbUNWb3VFTFhyMVlZQy1sbnozNEhfSlpiQWNmTnlMX1FIR1JsaXo1MXNJS3RTSERmZFVOamVxMHFSOUFySEJZeERjcGl3NVlUcHBFX1luWWhiX1JFbVpoWEItLUdV?oc=5",
+   "fonte": "DW.com",
+   "pub": "2026-12-04T20:58:49.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "Como usar a IA da Meta que revela quem não te segue de volta no Instagram",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1UtSl9WN3BSendGTm5vaDRNdUtuZWpJTFUwTExRNVpLMktkZzAtb29SbGZlUzNiT2E2ZFRhcVNuaUNUZkhJQktWclBoQjFQRWVmSDJSRENSUk1hUnF4WmZualRacXNOdUZIc3FqUGF1UFIzNlp3ZVA2MldESmZyOUtiWUdMWUtQUWRUcFFyRWhPQlVIeXNGYklhemk2OFRDTE5CcXNOdTlEU1ViT180eHFWTlM3NXR6RGxycjdadw?oc=5",
+   "fonte": "NSC Total",
+   "pub": "2026-12-04T20:55:34.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Vestido da vingança de princesa Diana esconde segredo revelado por ex-assessor real",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVmI4aHNHTlFoYV9wOEFHdkNMOHYxN1pmR1NiRF9WR3ptTGVJUGpReHR2TTFzSWNhRDlrZm9ycldIYmJiRjZ0QW1oWWF2WTIxTTRtMEwwcVk2NkhoQm55cGYyc2c3SXJrSW9IMlNpdkw0RG9HV0dvZ2lwRkdCTDUwUWU1SjBHTWp3Y2tTU0Zyc2g2NXA3UWpwejAtM0cxdDhObW9WMG56SE9Zc0Z6VXhrSTY0c21hN3NJLWszRE52WjBudWpPNks0cFh2UkFvY1R1NlNXenVNdDXSAecBQVVfeXFMTW5DeE5EanpyRGxFbzIta1NacVdpOF9uMTBQRVZRRml1SlB0alNiM05wcWhEWkRUb1lJbDl0Tk5EU1E0a204aXdFVXNQaEc0Ny1WaGMyQzdRMl91MFlOTE5UUEEtSDkzUDUwdGNqUVYtLWpTaGFLVmZiT0Z0SWUwZ2JWRXRMM0Q0M3lhNUFYcXE2aEFVTk82V2M1ai0wVWp6enF2dUFhTTdSb3hOeHFhemRQVjNkNjFad1E3aWZrWXppVVRnLUN6b3hZaHN0TnYycmQxV1FmdG5GUjU4a2N0Q2VwRFJrdkNZ?oc=5",
+   "fonte": "Globo",
+   "pub": "2026-12-04T20:28:37.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Pink reage à presença de Carey Hart em aplicativo de namoro em meio ao divórcio",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb19EZEdwZDZJQ3NxMFlJWlJYX1V3Y18yVUVndGhnOFcyQzVYVzhMZzJXZHk3blRWV2g1QWwyZWhINVZQTGxpWTkxZ3VLUTBPUkJDVHBmTzJkQ21qbGZGb0Y1WVBoQ2pBenBmV3lYemFoTUsyQlBXOUhoQ1E0NENZYnU1OWhzcUVYTV9vZFJGZDI5N0N5MTl6Z1pFZlNhLXhKOFdvWWo1NUY5WVcxdnZiNE95WXcyZjBBM2lpQmZrUk5JcGRPX0lUd29qZkpNbWNkUGFTYtIB4wFBVV95cUxNOUZOT21COWxOT0VfLWN0U3dRNUI2R0IzMXRpVEg3Yk5HU3F0QUlHZmhPck03d2VKanVYQ2RMNnJUOXR2NzNsMl95Q25WaHhNc1FZYWV6SUdtektZY0VMRTA4WHlENEhhdnNvOEEzb2h1MWs5bXozX0llWUlibXpVeU45cDdVRHl3NFVuel9ka2RRRmRPb0k1c2Q3ZHI4WDVlQmYwM2I1R00xY1lpMFJUeno4aWppeGdfdHdiaVpUTXJhbEttNi1fN2M0NzQtTWIwc0xNWWN3U1FMT3FjZ2kydEN6RQ?oc=5",
+   "fonte": "Globo",
+   "pub": "2026-12-04T20:17:06.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Santa Lolla apresenta a campanha CELEBRATE 2026",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQlFYOUdRdUxWWUo5SGxrVm9KMzQ4WU1oTGJfTm5zRTV6Nno1XzVIOXNmT25tSWMyaXZ5dWEtbExkZlN6U3h3eTNIOVFKblVwaWZSa21CUDZCWml2a0Vmd3VsUjhHRlBjRzRhQW52RnpyaEN0Z2FVMFdQM09SdmZpT240REtNYUxPN3BrbWFjZ2U?oc=5",
+   "fonte": "Farol da Bahia",
+   "pub": "2026-12-04T19:20:48.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Casa e achadinhos",
+   "titulo": "As vendas durante o Tet (Ano Novo Lunar) de 2027 na Shopee e na TikTok Shop podem aumentar em 26%.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT0Fwd0RsdS1jVHUzVzh5WFd0NVZfZnVheE13b3RSWUtkMG1tVzlHdjNyaUNERGZNTktPRGVnbVB0Sjlva1dhSlMxUlU4S0R4MzYyWnVTQmhMSFc1X21SdDlGczJJVEx4eEJzNUJxRW4tT1dQVXBGdFpvV1lzQmlTY053WW8yUHpIczJpSnVVZEc1UlN3?oc=5",
+   "fonte": "Vietnam.vn",
+   "pub": "2026-12-04T17:27:10.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Casa e achadinhos",
+   "titulo": "Uma empresa russa propôs investir em uma instalação de armazenamento de gás natural liquefeito (GNL) na província de Khanh Hoa.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0NjemdCTTkzNlZtTU53Z1B6VXktUjFuME9aaDNRMHJUWV9DTldiMnctRzVfQzQwTDN1UWxrVmpzNlhGZW03TTllaWtFaEZjWm14azVfa3dCc1NucXcyUUpLQzR5enBLUUNMYWUxS3pyV05FUGE2bFdocE9Fc0RfMWlWQlc1N1dTd21aRWpqMXlrMGR2RUIzaEpNWTZ3VHlGZ2pfbGd3MUR1Q3BWVVZnamVpRXA5Qzc5?oc=5",
+   "fonte": "Vietnam.vn",
+   "pub": "2026-12-04T13:12:10.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Tecnologia e apps",
+   "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQODZvNE1GSGVma3dFODNCQlJ3WU1UT2l2d25FdkYxTjd0WEFKRWZfVldHZkxUbTQ5aWh4enN4bThzODVYc3V1LXMwUXIwUlB5Y1BnZlAyVmtKdU1fTm8xcmpaM2xJZzNCZGZYNVp5a0FKZnZFUTVjdWp3cFdBbWUxNWpjam5KUmxQX0ZveWJyNUd0X2lnM2JaZUJDMHBIMXUwWmlPLUwyQ1diRTZzaUxTQTNjczRTQWU3eFZLcEhyTlllR1pEQjlZMVdEVlpzVkJ0cGtJUFNlZ9IB3AFBVV95cUxOM2FWbU1qbno0RWV3eWZaM0hJQmstWDFUbVlQOEhjNWd4bGoxam5pbDF3X3JUSDFpY2RlcGpOOFQ0cXZsbjl3MEZuWExwYURFbUdBLTBSalYxZVFkTzFJY2pDaGFwbnNyc2ZlMUY3bThPanpJdlRoa1RuSWF3Y2Jyd1NKbTE4UEdnYmRXVVJFZ3ZjMUdWNms1cjkteHFqemN4NEhNTDdtYWJDT1NBemFHYkNidkJ1dHBmdzlveFljQlFKdkhxMnZBVEJtUFMtZUVkZmp3SDc5LVVLcWhU?oc=5",
+   "fonte": "Estadão",
+   "pub": "2026-12-03T22:04:30.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Beleza e skincare",
+   "titulo": "Meghan Markle revela detalhe especial da decoração de sua mansão envolvendo o príncipe Harry e os filhos",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQX25OZVFuaGIyNnNyZ29kcVE4cWVLTUNzV0RySE9tLXlZSUlSMVhHU2QydXdyTUVldEUtWUY4dUJJZU5iZzJWdW92R3F2VnotRnhZR2cwQlN6RzVPaGF0dGRCM3hLYmtYYjVkTEJnUEtrOHNlNWZ2UHhwNUk5N0Vmd1VVM2JPQnZ5SEtxLWpZSjlmS3IwUVJvcW1fcUVhU0NNWnphSmVjbm9CRUt2OXV6T2dRanJTdXNuMWNyWm5LcjFoNXJzWUNBYnpqUFE1aG5uLWhocG1QenFEUGdUYzYwVnQtWm5yVEJQd2ltX2NENFFYT3dsWXfSAYQCQVVfeXFMUFFDbHJMUUdBb1o0QXFDSmpDdkZXYzJqOXV1U0ZGaHBZSE1TOUlGakNyNV9MU2pqb3Fvb2U4bEZhbVVzQjVQazFPY2xLeDVoenRkLUMyRXdHVWMtVEV0R2wtQThSLXBMUHJ5dmlXQjNhUDZ1amIzRHJJSzllZWs5M25ucGkyaHctRVk4clZJV3dRam1hOGhEZE1sMnYzSENIVXBaTEU0dmxPUFNBaVkzQW5odmpTTVJxcVh6MVJISnVid1FFQkVrbk9NVlVXOFpyQlc0eFZreEVTMk5hTEU3YU12U3llY25hU0JCOUx2WGJXVkM5VVBzLUlxTloweWpvR1d5QWs?oc=5",
+   "fonte": "Globo",
+   "pub": "2026-12-03T21:11:45.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Tecnologia e apps",
+   "titulo": "Vivaz desenvolve campanha com IA em reality do YouTube",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmVRcUZyZEItblNlZUhLbkJMSUtDTWhaa25XWm40NHFRT3hONXJPT2hHNXFfWmRDS21leHVBU0FMRHZMd1FjaFRLMl9yVE9DS2lCS0N2UW9YeVFrYk5EV2hibFRJT2JPbERmUVVFc09RSk9seVlRMzk5Q25MS3U2TG9ScjZtRjJLU2w2b1o3elFNcGdoNEJ3NS1nT3MtYnk0VmNheFkwZEUxdFVWSktIcEhWQWhaOGxTOERvU2kwVk1DMnktbWRTZGxnS2kyTGc?oc=5",
+   "fonte": "Terra",
+   "pub": "2026-12-03T21:06:00.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Tecnologia e apps",
+   "titulo": "Segurança de marca condiciona avanço de investimentos na economia de criadores",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdm1RYnd4dHpERC1yYnpSMHY3WGtaNU9fZDdwXzgtOTJxaVJEVmk2ZXEwdWlVWjBqWTVvUVlHUEtOSkRsWlJqQzFKZnNqbnRHTjVQVDRFUXVXaVY3SmJBNlFpWmVnd0pmMXo2MHZFcFluZV8zdGFDa3AyaU56ZDFKbHBsV1d1M25BaUVHX1duOFZkRkZjRHhNTDVrSGRHYTE3Uk9lbjFHWFVEYXZKX3c?oc=5",
+   "fonte": "Brasil Inovador",
+   "pub": "2026-12-03T19:05:06.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "A 1ª Câmara Cível do TJGO rejeitou, por unanimidade, o recurso do Estado de Goiás e manteve o fornecimento de enzalutamida a um idoso com câncer de próstata metastático. O tratamento custa cerca de R$ 9,7 mil por mês. O relator, desembargador Átila",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LMkh6dm0zYjdvR1Rrc2U0by0yTW1DQkVjLU9wV2tVUjhFUWVBQUVuV3ZPRlZYbG95X0FIcHVFM3NsbUFrcl83eE9Uano5RzF5VVE?oc=5",
+   "fonte": "Instagram",
+   "pub": "2026-12-03T17:00:31.000Z",
+   "resumo": "",
+   "dia": "2026-12-05"
+  },
+  {
+   "categoria": "Instagram",
+   "titulo": "A Justiça autorizou, nesta quinta-feira (3), a retomada parcial das transmissões ao vivo no Discord para usuários maiores de 18 anos. O recurso estava suspenso no Brasil desde agosto, após a transmissão ao vivo do suic*dio de uma menina de 13 anos na p",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yYXh5dHNRdEFJUFFqbDk4OVlNTVR4Ymt4SE9qdmNlZFlJT0tlQm1RWHBrVTR1cG5KdEw3dzF1X0dDSmNjRTdpNVhHMnZqUktoSG9Ja2lB?oc=5",
+   "fonte": "Instagram",
+   "pub": "2026-12-05T01:57:41.000Z",
+   "resumo": "",
+   "dia": "2026-12-04"
+  },
   {
    "categoria": "Casa e achadinhos",
    "titulo": "Mercado Livre, Shopee e TikTok: o novo jogo",
@@ -173,20 +524,11 @@
    "dia": "2026-12-04"
   },
   {
-   "categoria": "Instagram",
-   "titulo": "A Justiça autorizou, nesta quinta-feira (3), a retomada parcial das transmissões ao vivo no Discord para usuários maiores de 18 anos. O recurso estava suspenso no Brasil desde agosto, após a transmissão ao vivo do suic*dio de uma menina de 13 anos na p",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yYXh5dHNRdEFJUFFqbDk4OVlNTVR4Ymt4SE9qdmNlZFlJT0tlQm1RWHBrVTR1cG5KdEw3dzF1X0dDSmNjRTdpNVhHMnZqUktoSG9Ja2lB?oc=5",
-   "fonte": "Instagram",
-   "pub": "2026-12-04T13:54:39.000Z",
-   "resumo": "",
-   "dia": "2026-12-04"
-  },
-  {
    "categoria": "Tecnologia e apps",
    "titulo": "Meta muda regras de identificação de imagens e vídeos produzidos por inteligência artificial",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXd3aGxjRHA4WVRmVzNpOXd1NFBVMzlseXBRbnp4bTRIdkJmNGVhdlRqR2h2TUIzbDgtN0tuNHgxR2NvMS1RVFJNSlh3cjZmZzItaFBST2M0Y01YOFo4TEprZnk0N0VYOU45TkFmRXRJbTZzUFlFclBqUWN1RU0wZjI0c3cwcjZyNGRBa2xVOWxQRFF5VkhlWDB1NlplUzZDSmJHcGJPckdiLTRsVW95Z0ZhNDZ0NTV6ZkZuTGh6Z2hMNkx5?oc=5",
    "fonte": "SITEPD",
-   "pub": "2026-12-04T13:45:10.000Z",
+   "pub": "2026-12-04T13:44:53.000Z",
    "resumo": "",
    "dia": "2026-12-04"
   },
@@ -4158,348 +4500,6 @@
    "pub": "2026-11-24T19:30:00.000Z",
    "resumo": "500+ buscas · MULTILIVE. Thibaut Courtois uiteraard onder de lat bij Real, ook Maarten Vandevoordt (Leipzig) en Charles Vanhoutte (Feyenoord) starten",
    "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "champions league 2026",
-   "link": "https://www.liverpoolfc.com/news/confirmed-liverpool-travelling-squad-club-brugge-champions-league",
-   "fonte": "Liverpool FC",
-   "pub": "2026-11-24T19:30:00.000Z",
-   "resumo": "1000+ buscas · Confirmed: Liverpool's travelling squad for Club Brugge tie",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "Ex-assistente de Elizabeth Holmes rompe o silêncio e revela sinais suspeitos antes do escândalo da Theranos",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDY2ZUZDSWVmemJISUQ5Q0k3M0R6aHJSZlJlcTdfUlRNUGFHaUIyaXYxcjd3SmxiVzZnUG1PaWo4LUtZaTNFTEtpTU1zZ1MtRWVfVFBIQ0RrZXA5WmVBREJvcTIxcW83b25vSEpTLWFwRE4wQllEY0cyenZ2bV9RcVNpVW92SXkxZGlqZXpfQTBIeXB1MnYwZ0ZKR0laYVVCaGhTbERwSEJOTXNFLU92RnlRUDZibm9TNHNUdmZrSUc0NzJhbnZTYUhIT2FQcDZGSk0wVUY5X3B6RVA1UzJsUjNuUGJod3NmMnNWWVdzRGo3ZGw1cnRrWtIBhwJBVV95cUxPcWg1ZXdiVzBFVGRxbklDRkttaU0ydmIyNEZoSGFNcWlsVUZ0aVlxOUV0c0p0WTJXSEpES3NkQ09nN2FsQU1jTEUxdTJiYS1LMzVNdnN6SEE0azZGNDNYVWg2NjV5RWVSbUtuUlBFdjBlWl9XbjNQMGdlOFBxamZoel80RkZuNXJuU0l0U2xKS2Z0SFRtemdnUVNaM1JoVkhMWjNWTEpzelZXWUdNZF84MnQyenJwNER5V0Fjcy1Ca0JjeHFPM1FFVVBwOFF0SFdQMDVJR2tObl9oQnZtUnhMQjZBMzRXaDJRU0VRdDdTR1Zhbm9uakdURm1tUWxSWE1lZk53d2Zucw?oc=5",
-   "fonte": "Globo",
-   "pub": "2026-11-24T19:21:30.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "rb leipzig x lens",
-   "link": "https://www.goal.com/br/not%C3%ADcias/onde-assistir-a-rb-leipzig-x-lens-ao-vivo-quem-transmite-o-jogo-na-tv-e-no-streaming/bltdaa356d8d1a3b256",
-   "fonte": "Goal.com",
-   "pub": "2026-11-24T19:20:00.000Z",
-   "resumo": "1000+ buscas · Onde assistir a RB Leipzig x Lens ao vivo: quem transmite o jogo na TV e no streaming?",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "rumble",
-   "link": "https://clarksvillenow.com/local/montgomery-central-wrestling-teams-deliver-strong-performance-at-raptor-rumble/",
-   "fonte": "Clarksville Now",
-   "pub": "2026-11-24T19:20:00.000Z",
-   "resumo": "500+ buscas · Montgomery Central wrestling teams deliver strong performance at Raptor Rumble",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Tecnologia e apps",
-   "titulo": "A inteligência artificial está a mudar. O seu computador está a acompanhar?",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNenVsZnVqVTNyZTN4cUplXzM4MkY4SUZOM3puQmlfYmxQdkE1SW9taWpQMzZuOTF5Yk1OZW9YemRPcDFGbG5OQzcxbExvWjVKdnNMX3hXNDFHanJiZ0ZiNHQ0Z3JsWFlBdFN1SXVKdTl4clNGZWllbDRBbUhFTFNkX1RhZnBodHR1akdoMjNkOHdjX1VWVkw2S1p3M2FLRG5aT2FwUktjRGg?oc=5",
-   "fonte": "ECO",
-   "pub": "2026-11-24T18:50:54.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "Tom Brady admite ter cometido muitos erros na criação dos três filhos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkpIdzY2dm9vMWQ3TU9NWlJ6ZGZNUExBWDlNemV5YWZvV3oxaGVQa0ZobEt4ZGRwc1pCcWR5c0RJUVA2UjVmbVRuZ2FtN3ZnTUtxOXJPdnhIQ1BlS0szVEZtdGgtaFVyNzBYQkJZeEZ1RkU0NXp0akVrWE44TTd1Y2V2VzVLRkVIR0JWZnk1TzdxNk00b0FLMXJoUk5RSjc5UG8xMDV6NFk1M3c3SjdiMDRndGF3VmZ6OUU4b2NlNlB4bk42SXFJ0gHWAUFVX3lxTFBUTC1LcEVoOEg4WlRSbFVCUkNWbEpSVGFUUUFwZEdsQ1E0VFp3VHZlallGeHVwcnAyNGIxdXF6TVo5Rnp6VUxkR2pwQVJvUC1EMkhfMHRsOUxvNEJKdXNoNXZHZU9hdnlXYmhiRUJZX1Z5NTBXZmprNWtoaGdNbno0bGw4amhsQVktSG5uemdMdFU1N21Qa3VFVlF1T1lnZy1zSDhmWmRfSFBrMjltRlBSZGcyQmVGSjNhMkNKcm0tb0dDc2R3bXgzWXFtemlwa19WcFhkMkE?oc=5",
-   "fonte": "Globo",
-   "pub": "2026-11-24T18:26:23.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "WhatsApp lança figurinhas com som e sem moldura branca; saiba como usar",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeVB0MWFzUVpWUWFwZ2daRThGdmdWSlQ1OUVHZ0MzSjBBYmRiaENDaVYzVGplVGtaN0ZQajVWY3BmbFhtOE10clpSNkliTXdvOEc4aFQtZUZSX3ZWX1YxYmlsXzJUMEVZYmF0Qlo2bEJsZUpZMm55cngzMGN0YlhhdENkc25OdUFVVFZBdUQ5blJTREVMbVN2bm8yczI3OC1wQTk3S2pYTnVWd9IBrwFBVV95cUxOTzRMUC1ibGFpa2pQa0pveW1UY1hSZjh4Vmd6VlNoeV9TTV85QnR4MnpuVC04YUttaHFrNkp3UU9scWUyTXdMQWRRTllyYmcwbXpOd21EWDlkWDNkZ1dsOVZKNUJleXptYjRMVHhIdEhseTBwY2tGVDZlZjA4UEZ0ZURNZi1rR1FrX3pQZU1iNnFaeHZTVFVTUHpyODBrdnBVWHZNREhyTmgzSDFsNmVZ?oc=5",
-   "fonte": "Estadão",
-   "pub": "2026-11-24T18:18:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Tecnologia e apps",
-   "titulo": "A inteligência artificial pode substituir compositores?",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2t6dmkxeXdENUx2eDIyaHlJYXFaUXk2T3J6dDVjS1VaVXFBYVhLYnM2dzZwZl94YXhQOURld2JBUGw2aklFRU1JajkzbzhLU2NiSWF0UXNTTDBuQjV2NmhSUUs0dk5Hd2JicE5raTdmVkhkZ3B0RmtGdVlOSDJfVldLeUFTTklVSEpSRTJjNndmX1o4aDdVX042eUV3UzZlMVRyQTd4QUdLc2g1NW5neDROT1NwbGZlSXVaZ01xUi1MdHR4X2pia29fazFZM28?oc=5",
-   "fonte": "Terra",
-   "pub": "2026-11-24T18:11:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Casa e achadinhos",
-   "titulo": "Mercado Livre ativa cupom de 15% OFF em moda e calçados com abatimento de até R$ 35 na Black Friday",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmlOTVF1V1RUb0t3aWYzZk1sS1F4ZDZYTWxhNFllemJXLVloRE9ta0VDeVdreEtzbUxseENOS0Z5dndOSVlNa1h3RnJXZ1dueElJRjg3REdsajJzMEVXMmlDUC1fdUNhSWFBZlJvckY1aUhpQkZMcllNS1k1R2cya0xJWkRtT2c?oc=5",
-   "fonte": "Seletronic",
-   "pub": "2026-11-24T18:02:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "WhatsApp libera recurso de figurinhas com áudio",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTN3QkthMmZCbFJSTzhMOElNMng1ZmlQQksxR0I2N3JJa28zMXVCVUJTdWJBQzJiS2ZjSVV5aTZWc2ZtdEsxUXlwMmQ4STNXWWt6ZVRNZGIxX2daRVVhbDJGOTBxQ2ZSejV5U2RYTGVJeFQ1Q01yS0g3UWlNd0NCWWV6M3pubmhBZHFIcA?oc=5",
-   "fonte": "Meio e Mensagem",
-   "pub": "2026-11-24T18:01:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "WhatsApp libera figurinhas com som e prepara novo recurso de agendamento",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDM0dFUxQ013QzNmUjZtQnVtUTBBZjV3UDF0bWk1dHdIdVZCbFhwcWhGYjJqN0lENm5oOF91UjMwcjBpWjR2cVc3ZEVBTXI2V2Q5ZTdOVGh5ZWN6RWowUkh1c1c1bG1EYXZScVF2eThrb3NIM2l3MV9uVHV3clZPSEFMRmp6QURabUtqTTI2QmY4T1k5ZjB3SUdpSU5jRVl1WENGQU1lZmcxVU4wWUhBTncwdEh3LUtfUUNj?oc=5",
-   "fonte": "Portal Salvador FM",
-   "pub": "2026-11-24T17:41:20.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "WhatsApp lança recurso de figurinhas com som. Veja como funciona",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDAtckMxS3A1cnp5YnNmYUlkMDhNZmRBT1dFNnB0Z3lVRjNBMGo0a3YtZzUxdFMxNDBQSTh0QUpMeTM3c1d4ZXcwclNZYXpzV0NrUE4wTkJMMlJaRGJiZmk3Qkh0WElCV2NLRU9wVFY2MV9aQ3lORnRBUnZnbkRFaWZZUjU1bzdRTnlxMXgwWWx3MTdhVHAtY05EUGhWdHhpcVE?oc=5",
-   "fonte": "Metrópoles",
-   "pub": "2026-11-24T17:16:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "TikTok",
-   "titulo": "Drogaria Catarinense estreia no TikTok Shop",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMTllQcTkwa3pCUjZkMWFMNzFqZUprVVRLdkw4aThqblAtVzRXNGRJZ3Q2aE1RZmw1Si1NRXlRcWxwSGtNQlN5anVjbG5RUkc2QlNLWEVmR3p5SWZXRFNzeDliS09tTWVYbnJtU19PYnpBUnJ6aHFmaG9XcTY0SU0?oc=5",
-   "fonte": "Guia da Farmácia",
-   "pub": "2026-11-24T17:00:19.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "Hela: Of Mice & Magic ganha novo trailer com detalhes de gameplay, multiplayer e muito mais",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTFwb3pyXzg0cng3X0hxUlJjZTVQazZQdmpQeHZULUJKZWV6aG96VE9pU0k5WmhSSlhkVWlWWGJ2Y21mQlJoUDZ6M1MyekVpM280VmF0SktmY2Q4MDloWDg4WXRkTUR2M283OUUtRjZ3RmQ3MVZsaXZwdmxqaHhocEdYS1hEdjk0Nkp6T1N5R2dtZThxQi0tMWw1eDRCcGdfNlBQeUlyYWRSYkp0Q09n?oc=5",
-   "fonte": "Arkade",
-   "pub": "2026-11-24T17:00:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Tecnologia e apps",
-   "titulo": "Plataforma criada por estudantes monitora riscos climáticos em escolas da rede de ensino no Pará",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNm9ZMFdMeFJybFhrY0hSYnd5UnNGZ2NsaFZXdmVYWVVSZm14RjFTVDBZWElJa2laNmlXR1VnZzNvWTYxTHQ5YU1uVnBuWkc0VEV1bGxNV1l3VFZiZ0ZlR09nRlVIZUFTVE1sUUYyZTdieUZPbklodzVyWnpROV91alFvcGhtSkplZzJ0bkY5R1J4VEZRdVV6WWdHMHQ1YlJBeWxlSFNHWENBQ1B3OEh2eXpydW9oOGROdEt1QkMwblZYbXlDVmFJUHdB?oc=5",
-   "fonte": "Consed",
-   "pub": "2026-11-24T16:24:55.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "Gayer critica STF e anuncia recurso contra processo por injúria a Lula",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc05wM3FVRTdhclVYWFV5clpQaTJoSzhPQ19yZlljNUlCMS0ycGlTLS1ZcmZ4OG1QZWNsU1BIV1FuTFZNSjBITDZsYl9pWEhIbVhya2lyS09qd2JTVHo3TXozbmdwR0JwVFZHbzYwOGZaSmpyMkFmYjJDRHd3Y3JCTTJXZTJ3emJBeHU2aVlaenlFM2pJTGZfVFM4NUZWa3E4THpDT1h6RGZWZ2xnUjdYM3VKa014TkxFcmd5aw?oc=5",
-   "fonte": "Congresso em Foco",
-   "pub": "2026-11-24T13:56:33.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Criadores e UGC",
-   "titulo": "Câmara homenageia influenciadores digitais em Sessão Solene",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMk9IQzIxbGdUY0Y0VmF2SGQ2eUpjd2FnNlpOY1Z1Ym4zQWJWaDI0ZkxBWnk1TWxadTV3TzN6dk0tcGZ6OVpzTXRBN1dyc3VOTXI2TVprUnNBajRfZTFvMm0yTWZJWWc1dkRya3hpRUY5dVdaRUdxR1d0d3JYVGdabWREdTVKRG43V2hfajVjZ2FJY2VVUHZHdVRxWFlzUQ?oc=5",
-   "fonte": "Câmara Municipal de Aparecida de Goiânia",
-   "pub": "2026-11-24T13:42:46.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "TikTok",
-   "titulo": "Looksmaxxing: trend usa ChatGPT para avaliar beleza; entenda os riscos",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSkxaUnVwaDVkb3B4Mk5WbGVRSkdCS3VJZ0lNMEFIRG0xSTJLS1lPVG1xY2JJU2YwTmxEazVMWWg4YkVPLWNHZUZDZWhGNEd4TmI2YWtyeWZSZTY4dXRmTy0ycUNtU2RjUkFJOVU4Q0JLejdYd2tKRkl1dkhPUDU5VW9KTTBzdExrNHJIWUNrOElrWHQ0YWxWMXBYclp6LV9SSTBLMlM1dmt3SlF4NHNwOHVGZnZGZzRFRWp3dld1cWpRSUpnendCZVdhUHBJMGNSWkg4d3JjZkU5Z9IB2gFBVV95cUxQSkxaUnVwaDVkb3B4Mk5WbGVRSkdCS3VJZ0lNMEFIRG0xSTJLS1lPVG1xY2JJU2YwTmxEazVMWWg4YkVPLWNHZUZDZWhGNEd4TmI2YWtyeWZSZTY4dXRmTy0ycUNtU2RjUkFJOVU4Q0JLejdYd2tKRkl1dkhPUDU5VW9KTTBzdExrNHJIWUNrOElrWHQ0YWxWMXBYclp6LV9SSTBLMlM1dmt3SlF4NHNwOHVGZnZGZzRFRWp3dld1cWpRSUpnendCZVdhUHBJMGNSWkg4d3JjZkU5Zw?oc=5",
-   "fonte": "TechTudo",
-   "pub": "2026-11-24T13:36:43.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "WhatsApp ganha modo de câmera dupla para tirar fotos e gravar vídeos ao mesmo tempo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGtpT1IyX0hIV28xc19INk5YYjNtUW9KWFI2SVJoTk9qYWMxVllEcFN3bDNON2NqUXdtLXZTVTNHem5CZnRhQmtCdXR3RWpkT2Q0cjVMQXNKeUxncW5rYU5FU3ZnUXRhc0I2c3k2UGxZZ0xjQTlsb09tTk9tVkw5cWdVancwMEdrMHFodVlTMk9qVEpCSUdYVFRXTTlMVlnSAZ8BQVVfeXFMTmxraU9SMl9ISFdvMXNfSDZOWGIzbVFvSlhSNklSaE5PamFjMVZZRHBTd2wzTjdjalF3bS12U1UzR3puQmZ0YUJrQnV0d0VqZE9kNHI1TEFzSnlMZ3Fua2FORVN2Z1F0YXNCNnN5NlBsWWdMY0E5bG9PbU5PbVZMOXFnVWp3MDBHazBxaHVZUzJPalRKQklHWFRUV005TFZZ?oc=5",
-   "fonte": "Oficina da Net",
-   "pub": "2026-11-24T13:08:54.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Casa e achadinhos",
-   "titulo": "Shopee libera novo cupom de R$ 20 OFF a partir de R$ 60 na Black Friday",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vZ2xlQjZGaGE5ZGtibDNqUUdPaloydWZCejV6eUNCMEdZTHJWRlhVLXJtWkhsazcyS3lkUW4tdWEwY09RdE1IRk1kY1hCZ1RoMmRsdUN0NTVRQnFFaFQtQlAxRDE2VUpCNFlXYTBqTkw1cVhmVENMWnVmcGRpeW8?oc=5",
-   "fonte": "Seletronic",
-   "pub": "2026-11-24T13:02:05.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "Fender faz parceria com marca boutique e adiciona overdrive famoso ao Tone Master Pro",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1lmTUVmdUpHbGg1Zkt5b1lhNF9waWJWM3o5VFhGSHN1YXZZWmNWNGg0NE9LQ1pzUGMzR1RTeHBaZUNWOHhnVmJ1Q1R4R2I1ajZQQmhucERjeG5IUzY5RVNKTm9iR3hOZml1LV9IejJqRzlCcHJUc3VQTlFmUDZJTTFURnBtZFFOZEhTLWVZYXZzZkFWaV9kRnlBeUQ2ZC1Xalo3MDVOYzVBOVQ2WkRuWXJrbUJjaVRQXzJtOXpEbkY?oc=5",
-   "fonte": "Guitarload",
-   "pub": "2026-11-24T12:55:32.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "'Esperma de salmão' na rotina de beleza? Entenda a tendência que chamou atenção após vídeo de Rodrigo Faro",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSm5SaXFWbXZ6ZVpVX0tEeVh1VkljYVFsWjV4NTc0bXdvbEI2QUFJdUxvSlhjS0lVQkx2YWpFVWtkM0N2NmVqZ3BNcDFPY09XN2g0aUh6MUJwRDd0RURLczlXZjZmZG9ISWNFblVtQ3E0ZF8wbFo5TGdDZG1DUk9idlk2RW5JSGJ6ZnpITVhoaWZpbWkwNHdFMmdZVDItT2tPZUxYQk9sOXVuQTVGZ0pVUmJibWo0b0F3LUFJMDZJVGx6TVFaQkNyWG5lRWRfemdBbFh2UUdaYUVyMkRFX08yVGZHLVdhMjl2MFJMT2Jn0gH8AUFVX3lxTFAwN1lTSjFOdlUxTy1oUWo3bWVnd2k1VVdIcTRqR2dKRjhUSUNnU2dBOExPRHRoVGJ4cVJ4djZGLVlycVRVSkhEWG9CNG9WSkcxQXp1aVNZWUFqN18xWU0xVl9kamZ3eml6UHdVUmhrcUhmVFBuR1pRQWR0UThpVDVmTEtLQzFHa20xdjhLOUxrWVJsejJhTURiMGpXWEVMX0ZvdlhSTnFRY3p3NnBiVG1kekdsT0lGQ2ZSUDdJTnFRaGpsWWFBVkR0WjVfRVFscDIwZGswaUI2Qy1IV3BTUEV0cGx2aUE0ZGR3M1dmQmNVM3lma2lGazdueWd3dg?oc=5",
-   "fonte": "O GLOBO",
-   "pub": "2026-11-24T12:30:17.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "TikTok",
-   "titulo": "XUXA PREPARA MANSÃO PARA A CHEGADA DO PRIMEIRO NETINHO",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdG9TUHg1N19ILTl5X3JHR0NORU52X3BmWXl2ZFRmaUhCMFBXTnUwOU1pdmJJRWQ4UmR3OW9mRnlXcE42V1BfbC1iVmJIZUU3YXphS0EzZU1Qcm15OTJscC1UOVV4N3BYRmxZa2dMZHQxa3o4ajIxZmxqaUJNd29sV1M4aUhOTEZqZHZqdElrWkdaWGpGMV9pVHRtbWltcHU1MG9SU2tFT0N3UQ?oc=5",
-   "fonte": "Bahia Econômica",
-   "pub": "2026-11-24T11:32:18.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "Esqueceu de enviar um recado importante? Novo recurso do WhatsApp permite agendamento de mensagens",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY3ZuQVdhQlJjbTJiUFZxa2k4YnRLNXRsSUdGX2I4MXpKeVlQSzBQNy1HSGZUVFhlcV9tZXpFVEJGdjNTSjNadWJNTVlGMFFFVWt1bExjWmdZQzFZOWJxaldXOVFsbGsybW40andwMS1EcDBQdHRRdU1ldkV6ZldmWElyejB4dVFCQ185SHdmdWNyOXpDU2NScXh6MlgyM2N1aGZyYkJoNWR5eUktOVd3YkNJSzE3NFc0ejBadmtNU2NNa1Robi1TOXRlVDFzUjlOdHhrZnlYRWVuZw?oc=5",
-   "fonte": "TVTEC Jundiaí",
-   "pub": "2026-11-24T11:00:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Criadores e UGC",
-   "titulo": "Viih Tube cria emissora digital com 25 influenciadores",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0stUUJXNERPUG53dXFEeU4yN1dWbk4xaHQ2RGpvY0hzQURiQnhoa3dJUDJqLUxqSS0xRVlOMU1DMzR5bWNVTENpSjZaV1pvVHR4cUZxSWFxLXpackk5UFlEOHJqUE1aSEtvZFdfVl9EYlBQazhZeHhsQnFmc0dTRk9hdkdmTkJqVzFEOWIwUVhtZi02UHJXc0ZR?oc=5",
-   "fonte": "Meio e Mensagem",
-   "pub": "2026-11-24T09:00:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "Black Friday: veja como economizar em moda, beleza, sexyshop, esportes e cuidados pessoais",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSlNVSkV0T1pjOGM3U3hKVkRaWmtJNUdVcXZBZGhKbmNBQk9pTERsV2lFZzFwZUFvN1czMFB3ZUZZZnZzNTE2bW1JVTZSVXNkcjFpSXZiVmVVdzRNUVc1Mk45TXc1a0J6NXg1M3RidlJJMFNSMjliR0E2NGVxOVN4R2F6YWNDZnU1TzNzSUx1dWtNVDR2VjlmRlcxcDZ4X2R2UkZCcjVLZmkzdXpJME9aOHBRR1Jvdl9wS2VDNEMxeVdvdXZLanNWajJzYWJHLTdtQ3NVem9fN2rSAecBQVVfeXFMT3RoZmNBR1ptdEZZeWNDM1ZOd1dDblB0dTA5ZVd2SU5EUm5Hbjd6MGg3QjNlbllqSnRwQ1M1dlBsT3hpNGJGLUlDVndJV2JON0xhcmlCcUhXbFc5Y0ZhV1pvS0NvclNSX1dNTHVHbkxsQUkyRTh4dTJ1QVRDR0hHcjNJYVlMM09FeXpfYjFmRjVqMjFTTXZUUmtpQ2k5NE9WMDJQdmVtM0VUMk9TclRuNjVzaGlGVHU0Nl9Tal9Oa3c0aC1OWVBDOXBlNUtfem9jOGoyVDFlMzFUZ281N0xJdkJ2VnV0bmFV?oc=5",
-   "fonte": "Extra online",
-   "pub": "2026-11-24T09:00:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "A dentista Mara Kenia Dier Lucas, de Cuiabá, tentou utilizar a absolvição da cunhada, a empresária Thaysa Lucas, para reverter sua condenação a 16 anos e oito meses de prisão por tráfico interestadual de drogas e associação para o tráfico. O argumento,",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QWURLVEJhekxZNkZXcWpONG5tUE01WXd1Uk5CaU01ZXNVclRtejY3ZF82R1V2czVZZnduQ0R2Q2VxVVU3U1JrUFoyMFRqVzhiV3c?oc=5",
-   "fonte": "Instagram",
-   "pub": "2026-11-24T03:15:06.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "TikTok",
-   "titulo": "Trend perigosa incentiva jovens a usar remédios contra câncer para crescer",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lY2FtaHo5ODRqMFNkVzNCdVR1dGV1X3U4U3dnTzlOU2dTMXlxalNaRDZkT2xhb3hhcmVYemVPcmZNcXllZDRiNlpURGNVV1Y1RDdFazdjclBtaWU4OEduUUI1MWtKWXZmbHg5bFM2QVdhQ0NhOFllTA?oc=5",
-   "fonte": "Segundo a Segundo",
-   "pub": "2026-11-23T23:30:00.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Instagram",
-   "titulo": "'Publiquei um meme', diz Gayer após STF manter processo por injúria a Lula",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOU5RcGMzbFdrbVZhWGVHc200SEJFelhnV0FhU0JiUTd0V215MlZXNnBGSHNhOWRMdEZlNEYwa3Q4elR4S2RmRlBKa012bDFBR2VQUzR3X2RYdzVBRUd3ak5sTHdLVWJjeUI0bmFISUNQS1VWWEl1dzdpN2RONHFtZjBqZXI5TGNsWXZlaEhBOWpUVml1bVBTTjlsX0NqdGN0T0hJcFZWRmVhTlBvZWhYVktQc0N1dUFqWmEyRWMxZGl5UExjOGJNbWM3cTJJLV9Gd3lzNlY5OA?oc=5",
-   "fonte": "UOL Notícias",
-   "pub": "2026-11-23T23:23:44.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "Muito além das telas: os looks de Mckenna Grace que brilharam na divulgação de Jogos Vorazes",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSzUwZmF5NnpIVXk1eThsZE5maWV3YmY1RGE3YV9XcDJndnpVRkdGM1N0VE8xSUFpN0V4VHVlakthOVNzWHhxVVF3SFg1Tlc3QTlud19NUXVuakx1bjFLZ3hleko2VEdBMW5tTzJ1RlFiVlNYVHdqeE5XOV9QT2doNA?oc=5",
-   "fonte": "GPS Brasília Portal de Notícias do DF",
-   "pub": "2026-11-23T22:30:10.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "GTA 6: como o jogo virou fenômeno na moda, na música e na cultura pop",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWQ2QzZ5dnhtcGJGRUJ6MUpCTVhiZmp0MUZIR0FOeXNjZTJjcGd2U1B6N2o0Nmpfcmk2SVJzM0lTdF9QRVgxS3ZzOVV2UUZxRVNMZFloZkpWcGZWVS02cHcwcUtNcGZjWXF0b1gybDY0Z2pxc2dyV0lBVGtBemlESmExdkxyZ0Q2aXNZN01VQm53SnAwdzRsdFlwdjU?oc=5",
-   "fonte": "FFW",
-   "pub": "2026-11-23T16:30:18.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Beleza e skincare",
-   "titulo": "Principais temas de pesquisa para festas de crianças este ano – e quais são as tendências para 2027?",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3ZyekdmWXE3ek15R3dLeFEwYWZ5dnY2cUt4ZmhMR1owWVYyczZVOFhudjBHQ0IwSFQwWkZBSUVaNXBRNmNUdjNMUzFDM1ZnY2hhZjdEN3NEam01cFBsY2ZjNWg5bG5hUG4tQTJJZk82bzBqZjBTdUZXSGwwbmRuVnNmS0lSaUt2a1d0cjFaQmloMmhiemdISzdOWjFzcFc0aFBQa0VpZ0dONGp1QnYtWnB4RFVEWGlRZUZsd3dqeW9FSXBsb0F1MnM0Y3hnZ9IB0wFBVV95cUxQaEtTV3lGakZoMU1kdjBvNk44a1RobWFxTDFzZDlLS3gtLWdsYVZ5NnpITFNJZ3czV092X3gybU1SLVNyNHFQblpBRGs3SGEtTUNTM282bXY4dm00anJxUUwzclM4MFFpa25iOUY5Mm1vZlBOQ0FVMnRxMm8yUjF3TkxfU0xnYjUtMndWWlNoTkpxN1ZSNWhvckJueGw5aFpBU0ZUc3F1a0poSFpVaWtWVU9PR2dMTjZhZUxFVEFLZUFkbzE0ZVIyZ0NOd2Jpb0o3bzg0?oc=5",
-   "fonte": "UOL",
-   "pub": "2026-11-23T14:56:18.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "TikTok",
-   "titulo": "Seu rosto não é lasanha: rotina de skincare simples",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzZJY2tweFZBbURFRHQwZzY2SXR5amh1MkF5MkQ0SGdUME9NbHVIbFJ3OVB4QkJab1F4LXpQQ2d3SzhLSm5BNVB1RGQyb1FtZGc2MVdlSm1GM1hUZUN5UUVNVTZ0bVJtdV9jLVRPM2JzMEtWeDBveG90Yl91akM3Wk9pNUNqTnlo?oc=5",
-   "fonte": "Revista Ana Maria",
-   "pub": "2026-11-22T13:00:02.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Criadores e UGC",
-   "titulo": "Influenciadores dão retorno: o problema é como as marcas medem",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ29OcnU2bGtlS3FJNmJPbk05RHZuNWYyOXJpQnpoQWxvUnNnRmdTYWN3N2Z3WnIzQ1c5X0NsaUNQUEtjanE3bjVWbVM3Tm9lRFBJMkdWSWRrSVVabVBleV9OMzlGY2xTNnFPVUViMTFXT2phZ2NHX0VZV2ZKS1J6djNZX3JUeVF2d09wNkhqWWhTT09ac2NNZ3J2TWpPZjVZZ3lPYkxDNGR5cEcxczBGXw?oc=5",
-   "fonte": "Fator Brasil",
-   "pub": "2026-11-19T11:17:25.000Z",
-   "resumo": "",
-   "dia": "2026-11-24"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "prefeitura municipal de santarém",
-   "link": "https://santarem.pa.gov.br/noticias/assistencia-social/projeto-transformar-fortalece-prevencao-a-violencia-sexual-contra-criancas-e-adolescentes-na-regiao-do-lago-grande-o7bnpb",
-   "fonte": "Prefeitura de Santarém",
-   "pub": "2026-11-23T20:40:00.000Z",
-   "resumo": "200+ buscas · Projeto Transformar fortalece prevenção à violência sexual contra crianças e adolescentes na região do Lago Grande",
-   "dia": "2026-11-23"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "scheila carvalho",
-   "link": "https://gshow.globo.com/comportamento/beleza/noticia/scheila-carvalho-mostra-resultado-apos-30-dias-de-lifting-facial.ghtml",
-   "fonte": "Gshow",
-   "pub": "2026-11-23T20:40:00.000Z",
-   "resumo": "200+ buscas · Scheila Carvalho mostra resultado após 30 dias de lifting facial",
-   "dia": "2026-11-23"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "lua cheia",
-   "link": "https://vogue.globo.com/astrologia/noticia/2026/11/superlua-do-castor-de-24-de-novembro-de-2026-aqui-estao-os-4-signos-do-zodiaco-mais-impactados-por-suas-poderosas-energias.ghtml",
-   "fonte": "Globo",
-   "pub": "2026-11-23T20:40:00.000Z",
-   "resumo": "200+ buscas · Superlua do Castor de 24 de novembro de 2026: aqui estão os 4 signos do zodíaco mais impactados por suas poderosas energias",
-   "dia": "2026-11-23"
-  },
-  {
-   "categoria": "Em alta no Brasil",
-   "titulo": "greve",
-   "link": "https://www.rtp.pt/noticias/mundo/russia-entre-a-repressao-atual-e-o-passado-estalinista_v1781042",
-   "fonte": "RTP",
-   "pub": "2026-11-23T20:40:00.000Z",
-   "resumo": "200+ buscas · Rússia. Entre a repressão atual e o passado estalinista",
-   "dia": "2026-11-23"
   }
  ]
 }
