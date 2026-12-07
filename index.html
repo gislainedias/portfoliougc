@@ -192,36 +192,22 @@ iframe.ytp{position:absolute;inset:0;width:100%;height:100%;border:0;transform:s
 .win-simple:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--tinta)}
 
 /* Serviços */
-.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 24px}
-/* Estrelas pixeladas (estilo 16-bit) com o serviço escrito dentro */
-.star{position:relative;width:100%;max-width:390px;margin:0 auto;aspect-ratio:1;container-type:inline-size}
-.star-float{position:absolute;inset:0;animation:flutuar var(--ft,3.6s) ease-in-out var(--fd,0s) infinite}
-@keyframes flutuar{0%,100%{transform:translateY(0)}50%{transform:translateY(-5%)}}
-.star svg{position:absolute;inset:0;width:100%;height:100%}
-.star-txt{position:absolute;left:24%;right:24%;top:34%;bottom:22%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#000;font-weight:800}
-.star-txt .n{font-family:var(--y2k);font-weight:700;font-size:4.6cqw;color:#000;line-height:1;margin-bottom:1.2cqw}
-.star-txt h3{font-size:5cqw;font-weight:900;line-height:1.1;margin-bottom:1.6cqw;color:#000}
-.star-txt p{font-size:3.2cqw;font-weight:700;line-height:1.28;color:#000}
-/* Cenário de videogame antigo atrás das estrelas */
-.sec.game{background:linear-gradient(#C7A6F2,#DCC4F7);padding-bottom:150px}
-.sec.game .eyebrow,.sec.game .sec-title,.sec.game .sec-title .hl{color:#fff}
-.sec.game .eyebrow,.sec.game .sec-title{text-shadow:3px 3px 0 #7A3E9D}
-.sec.game .sec-title .hl{background:none}
-.sec.game .sec-sub{color:#fff;font-weight:500;text-shadow:2px 2px 0 #7A3E9D}
-.sec.game .wrap{position:relative;z-index:1}
-.game-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.cloud{position:absolute;width:130px;animation:nuvem 50s linear infinite alternate}
-.cloud svg,.bush svg{width:100%;height:auto}
-.cloud.c1{top:9%;left:3%}
-.cloud.c2{top:42%;right:4%;width:100px;animation-duration:64s;animation-direction:alternate-reverse}
-.cloud.c3{top:70%;left:8%;width:110px;animation-duration:58s}
-@keyframes nuvem{from{transform:translateX(0)}to{transform:translateX(60px)}}
-.qblock{position:absolute;top:12%;right:9%;width:54px;height:54px;display:grid;place-items:center;background:#FFD21F;border:4px solid #7A3E9D;font-family:var(--y2k);font-weight:700;font-size:1.9rem;color:#7A3E9D;animation:flutuar 2.8s ease-in-out infinite}
-.bush{position:absolute;bottom:72px;width:240px}
-.bush.b1{left:4%}
-.bush.b2{right:6%;width:190px}
-.ground{position:absolute;left:0;right:0;bottom:0;height:72px;border-top:4px solid #7A3E9D;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' shape-rendering='crispEdges'%3E%3Crect width='64' height='64' fill='%23F48FBE'/%3E%3Cpath d='M0 2h64M0 34h64M0 62h64M16 2v32M48 2v32M0 34v28M32 34v28M64 34v28' stroke='%23FFD1E6' stroke-width='2' fill='none'/%3E%3Cpath d='M0 0h64M0 32h64M16 0v32M48 0v32M0 32v32M32 32v32' stroke='%237A3E9D' stroke-width='2' fill='none'/%3E%3C/svg%3E") 0 0/64px 64px}
-@media (max-width:560px){.sec.game{padding-bottom:120px}.ground{height:56px}.bush{bottom:56px;width:160px}.bush.b2{width:130px}.qblock{display:none}}
+/* Serviços em pastas de arquivo, com a foto saindo de dentro */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}
+.pasta{position:relative;padding-top:178px;--cor:var(--rosa)}
+.pasta-foto{position:absolute;top:0;left:9%;width:74%;height:215px;border-radius:12px;overflow:hidden;transform:rotate(-2.5deg);box-shadow:0 10px 24px rgba(42,22,32,.16);transition:transform .35s ease;z-index:0}
+.pasta:nth-child(even) .pasta-foto{transform:rotate(2deg)}
+.pasta:hover .pasta-foto{transform:translateY(-14px) rotate(-1deg)}
+.pasta-foto img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.pasta-ph{width:100%;height:100%;display:grid;place-items:start center;padding-top:66px;background:linear-gradient(150deg,#fff 0%,var(--ph,#F3C6D3) 100%);color:var(--vinho)}
+.pasta-ph svg{width:42px;height:42px;opacity:.55}
+.pasta-corpo{position:relative;z-index:1;background:var(--cor);border-radius:0 16px 16px 16px;padding:30px 26px 34px;min-height:190px;box-shadow:0 8px 20px rgba(42,22,32,.08)}
+.pasta-aba{position:absolute;left:0;bottom:calc(100% - 1px);width:62%;height:32px;background:var(--cor);border-radius:14px 0 0 0;clip-path:polygon(0 0,86% 0,100% 100%,0 100%);padding:10px 16px 0;font-family:var(--head);font-weight:700;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta)}
+.pasta-corpo h3{font-family:var(--head);font-weight:800;font-size:1.25rem;color:var(--vinho);margin-bottom:8px;line-height:1.2}
+.pasta-corpo p{font-size:.92rem;line-height:1.55;color:var(--tinta);max-width:88%}
+.pasta-rabisco{position:absolute;right:-14px;bottom:-16px;width:62px;height:62px;color:var(--vinho);transform:rotate(-8deg);z-index:2;pointer-events:none}
+.pasta:nth-child(3n+2) .pasta-rabisco{top:-34px;bottom:auto;right:-10px;transform:rotate(12deg)}
+@media (max-width:560px){.pasta:nth-child(3n+2) .pasta-rabisco{top:auto;bottom:-16px;right:-8px;transform:rotate(-8deg)}.pasta-rabisco{right:-8px}}
 @media (prefers-reduced-motion:reduce){.star-float,.cloud,.qblock{animation:none}}
 
 /* Números e depoimentos */
@@ -529,7 +515,7 @@ footer.site :focus-visible{outline-color:var(--amarelo)}
   </div>
 </section>
 <!-- ============ 5. COMO EU TE AJUDO ============ -->
-<section class="sec game" id="servicos">
+<section class="sec servicos" id="servicos">
   <div class="wrap">
     <span class="eyebrow reveal">Como eu te ajudo</span>
     <h2 class="sec-title reveal">Seis jeitos de <span class="hl">brilhar</span> juntas</h2>
@@ -750,13 +736,15 @@ let TRABALHOS = [
 
 /* Seis serviços. */
 const SERVICOS = [
-  { titulo: "Vídeo UGC", texto: "Vídeo com roteiro aprovado, gravado com naturalidade e pronto para o seu perfil ou para o seu anúncio." },
-  { titulo: "Corte para anúncio", texto: "Edição pensada para tráfego pago: gancho forte nos primeiros segundos e chamada clara para a ação." },
-  { titulo: "Fotos do produto", texto: "Fotos reais, bem iluminadas e com cara de uso do dia a dia para vitrine, site e redes sociais." },
-  { titulo: "Unboxing", texto: "A abertura da sua embalagem contada de forma espontânea, mostrando cada detalhe do produto." },
-  { titulo: "Publicação no meu perfil", texto: "Divulgo o seu produto para a minha audiência, com legenda e marcação combinadas com você." },
-  { titulo: "Pacote mensal", texto: "Conteúdos todo mês com preço melhor e calendário organizado, para a sua marca aparecer sempre." }
+  { etiqueta: "(Vídeo)", titulo: "Vídeo UGC", texto: "Vídeo com roteiro aprovado, gravado com naturalidade e pronto para o seu perfil ou para o seu anúncio.", foto: "images/servicos/video-ugc.webp" },
+  { etiqueta: "(Anúncio)", titulo: "Corte para anúncio", texto: "Edição pensada para tráfego pago: gancho forte nos primeiros segundos e chamada clara para a ação.", foto: "images/servicos/corte-anuncio.webp" },
+  { etiqueta: "(Fotografia)", titulo: "Fotos do produto", texto: "Fotos reais, bem iluminadas e com cara de uso do dia a dia para vitrine, site e redes sociais.", foto: "images/servicos/fotos-produto.webp" },
+  { etiqueta: "(Experiência)", titulo: "Unboxing", texto: "A abertura da sua embalagem contada de forma espontânea, mostrando cada detalhe do produto.", foto: "images/servicos/unboxing.webp" },
+  { etiqueta: "(Divulgação)", titulo: "Publicação no meu perfil", texto: "Divulgo o seu produto para a minha audiência, com legenda e marcação combinadas com você.", foto: "images/servicos/publicacao-perfil.webp" },
+  { etiqueta: "(Combo)", titulo: "Pacote mensal", texto: "Conteúdos todo mês com preço melhor e calendário organizado, para a sua marca aparecer sempre.", foto: "images/servicos/pacote-mensal.webp" }
 ];
+/* Para trocar a foto de um serviço: salve a imagem na pasta images/servicos/ e coloque o caminho em foto,
+   por exemplo foto: "images/servicos/video-ugc.jpg". Enquanto estiver vazio, aparece um espaço de foto. */
 
 /* Duas métricas (com contador animado), uma de cada lado do celular. */
 const METRICAS = [
@@ -928,94 +916,28 @@ trabCarousel.addEventListener("click", e => {
 });
 mostrarNicho(nichoAtivo);
 
-/* Serviços: "janelinhas" estilo Y2K */
-/* Estrela de pixels: o desenho é gerado em uma grade 24x24 (cada quadradinho é um "pixel") */
-function estrelaPixel() {
-  const N = 24, cx = 11.5, cy = 12.9, R = 11, r = 7.4;
-  const v = [];
-  for (let k = 0; k < 10; k++) {
-    const a = -Math.PI / 2 + k * Math.PI / 5, d = k % 2 ? r : R;
-    v.push([cx + d * Math.cos(a), cy + d * Math.sin(a)]);
-  }
-  const dentro = (px, py) => {
-    let c = false;
-    for (let i = 0, j = 9; i < 10; j = i++) {
-      const [xi, yi] = v[i], [xj, yj] = v[j];
-      if ((yi > py) !== (yj > py) && px < (xj - xi) * (py - yi) / (yj - yi) + xi) c = !c;
-    }
-    return c;
-  };
-  const g = [];
-  for (let y = 0; y < N; y++) { g.push([]); for (let x = 0; x < N; x++) g[y].push(dentro(x + .5, y + .5)); }
-  const on = (x, y) => x >= 0 && y >= 0 && x < N && y < N && g[y][x];
-  let s = "";
-  const px = (x, y, f, o) => { s += `<rect x="${x}" y="${y}" width="1" height="1" fill="${f}"${o ? ` opacity="${o}"` : ""}/>`; };
-  /* contorno laranja, anel dourado por dentro, corpo amarelo e brilho claro no lado de cima/esquerda */
-  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
-    if (!on(x, y)) continue;
-    const borda = !on(x - 1, y) || !on(x + 1, y) || !on(x, y - 1) || !on(x, y + 1);
-    if (borda) { px(x, y, "#F29220"); continue; }
-    const anel = !on(x - 2, y) || !on(x + 2, y) || !on(x, y - 2) || !on(x, y + 2) || !on(x - 1, y - 1) || !on(x + 1, y - 1) || !on(x - 1, y + 1) || !on(x + 1, y + 1);
-    if (anel) px(x, y, "#FFC81E");
-    else if (y >= 8 && y <= 9 && x >= 6 && x <= 11) px(x, y, "#FFFEC8");
-    else if (x + y < 21 && y < 14) px(x, y, "#FAF45A");
-    else px(x, y, "#FFE02A");
-  }
-  return `<svg viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges" aria-hidden="true" focusable="false">${s}</svg>`;
-}
+/* Serviços: pastas de arquivo com a foto saindo de dentro */
+const RABISCOS = [
+  /* laço */ '<path d="M32 30c-8-12-22-14-24-6s14 10 24 6zm0 0c8-12 22-14 24-6s-14 10-24 6zm-2 2-8 26m12-26 6 24"/><circle cx="32" cy="30" r="3"/>',
+  /* clipe */ '<path d="M22 54V16a8 8 0 0 1 16 0v34a5 5 0 0 1-10 0V20"/>',
+  /* lupa */ '<circle cx="26" cy="26" r="14"/><path d="m36 36 18 18"/><path d="M19 22a8 8 0 0 1 7-5"/>',
+  /* coração */ '<path d="M32 52S10 38 10 24a10 10 0 0 1 22-4 10 10 0 0 1 22 4c0 14-22 28-22 28z"/>',
+  /* estrela */ '<path d="m32 8 7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2z"/>',
+  /* fita */ '<path d="M8 22c10-6 20 6 30 0s16-4 18 0M12 40c10-6 20 6 30 0s12-4 14 0"/>'
+];
+const CORES_PASTA = ["var(--rosa)", "var(--amarelo)", "var(--lilas)", "var(--lilas)", "var(--rosa)", "var(--amarelo)"];
+const CAMERA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
 $("#servGrid").innerHTML = SERVICOS.map((s, i) => `
-  <article class="star reveal" style="--d:${(i % 3) * .08}s">
-    <div class="star-float" style="--fd:${-(i * 0.7).toFixed(1)}s;--ft:${(3.4 + (i % 3) * 0.5).toFixed(1)}s">
-      ${estrelaPixel()}
-      <div class="star-txt">
-        <span class="n" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
-        <h3>${esc(s.titulo)}</h3><p>${esc(s.texto)}</p>
-      </div>
+  <article class="pasta reveal" style="--d:${(i % 3) * .08}s;--cor:${CORES_PASTA[i % 6]};--ph:${CORES_PASTA[(i + 2) % 6]}">
+    <div class="pasta-foto">${s.foto
+      ? `<img src="${esc(s.foto)}" alt="${esc(s.titulo)}" loading="lazy">`
+      : `<div class="pasta-ph">${CAMERA}</div>`}</div>
+    <div class="pasta-corpo">
+      <span class="pasta-aba">${esc(s.etiqueta)}</span>
+      <h3>${esc(s.titulo)}</h3><p>${esc(s.texto)}</p>
     </div>
+    <svg class="pasta-rabisco" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${RABISCOS[i % 6]}</svg>
   </article>`).join("");
-
-/* Fundo de videogame antigo (nuvens, moita, tijolos e bloco de interrogação), desenhado em pixels */
-function pixelArt(linhas, paleta) {
-  const w = Math.max(...linhas.map(l => l.length));
-  let s = "";
-  linhas.forEach((l, y) => {
-    let x = 0;
-    while (x < l.length) {
-      const c = l[x];
-      if (c === "." || !paleta[c]) { x++; continue; }
-      let f = x; while (f < l.length && l[f] === c) f++;
-      s += `<rect x="${x}" y="${y}" width="${f - x}" height="1" fill="${paleta[c]}"/>`;
-      x = f;
-    }
-  });
-  return `<svg viewBox="0 0 ${w} ${linhas.length}" shape-rendering="crispEdges" aria-hidden="true" focusable="false">${s}</svg>`;
-}
-const NUVEM = pixelArt([
-  ".....kkkk.......",
-  "...kkwwwwkk.....",
-  "..kwwwwwwwwkkkk.",
-  ".kwwwwwwwwwwwwwk",
-  "kwwwwwwwwwwwwwwk",
-  "kwwwwwwwwwwwwwwk",
-  "kwwbbwwwbbwwbbwk",
-  ".kwwwbbwwwwbwwk.",
-  "..kkkkkkkkkkkk.."
-], { k: "#7A3E9D", w: "#fff", b: "#EBD9FF" });
-const MOITA = pixelArt([
-  "....kkk.......kkk.......kkk....",
-  "...kgggkk....kgggkk....kgggkk..",
-  "..kggGgggkkkkggGgggkkkkggGgggk.",
-  ".kgggggggggggggggggggggggggggggk",
-  "kggGgggggGgggggggGgggggggGggggggk",
-  "kggggggggggggggggggggggggggggggk"
-], { k: "#7A3E9D", g: "#FFA6CE", G: "#F26BAA" });
-$("#servicos").insertAdjacentHTML("afterbegin", `
-  <div class="game-bg" aria-hidden="true">
-    <span class="cloud c1">${NUVEM}</span><span class="cloud c2">${NUVEM}</span><span class="cloud c3">${NUVEM}</span>
-    <span class="qblock">?</span>
-    <span class="bush b1">${MOITA}</span><span class="bush b2">${MOITA}</span>
-    <div class="ground"></div>
-  </div>`);
 
 /* Números, resultados e depoimentos: mesma estetica de janelinha */
 ["#metricL", "#metricR"].forEach((id, i) => {
