@@ -131,10 +131,32 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em;color:var
 
 /* Sobre: céu com nuvens, nota estilo iOS e mapa */
 .sec.about{background:#CFE2F6 url('images/ceu-sobre.jpg') center/cover no-repeat;--ios:-apple-system,BlinkMacSystemFont,'Inter',Helvetica,Arial,sans-serif}
-.about-grid{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;grid-template-areas:"foto nota" "vazio mapa";gap:32px 48px;align-items:center}
+.about-grid{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;grid-template-areas:"foto nota" "skills mapa";gap:32px 48px;align-items:center}
 .about-photo-img{grid-area:foto;position:relative;z-index:1;display:block;width:100%;max-width:440px;height:auto;margin:0 auto;filter:drop-shadow(0 14px 22px rgba(40,70,110,.22))}
-/* Espaço reservado abaixo da foto */
-.about-vazio{grid-area:vazio;min-height:320px;align-self:stretch}
+/* Boneca animada, entre as janelas e o mapa */
+.about-boneca{grid-area:mapa;justify-self:start;position:relative;z-index:1;width:calc(26% + 28px);height:auto;margin-left:-34px;filter:drop-shadow(0 14px 18px rgba(40,70,110,.25))}
+/* Janelas de Hard e Soft Skills, abaixo da foto */
+.skills{grid-area:skills;position:relative;z-index:1;align-self:start;display:grid;gap:22px;font-family:var(--ios)}
+.janela{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(40,70,110,.24)}
+.janela:nth-child(1){margin-right:22px}
+.janela:nth-child(2){margin-left:22px}
+.janela-barra{display:flex;align-items:center;gap:14px;padding:10px 14px;border-bottom:1px solid #e5e5ea}
+.janela-barra .mapa-bolas{flex:none;gap:6px;margin:0}
+.janela-barra .mapa-bolas i{width:10px;height:10px}
+.janela-barra>svg{flex:1;min-width:0;height:auto}
+.janela-corpo{padding:20px 24px 22px}
+.janela h3{font-family:var(--ios);font-size:1.7rem;font-weight:800;letter-spacing:-.03em;color:#4a2c3a;margin:0 0 14px 6px}
+/* Título com cara de texto selecionado no iPhone */
+.selecao{position:relative;display:inline-block;padding:2px 8px;background:#F9D3E6}
+.selecao::before,.selecao::after{content:"";position:absolute;width:2px;top:0;bottom:0;background:#E573AC}
+.selecao::before{left:-2px}
+.selecao::after{right:-2px}
+.selecao i::before,.selecao i::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#E573AC}
+.selecao i::before{left:-6px;top:-8px}
+.selecao i::after{right:-6px;bottom:-8px}
+.janela ul{list-style:none;font-size:.95rem;line-height:1.45;color:#1c1c1e}
+.janela li{position:relative;padding-left:18px;margin-top:8px}
+.janela li::before{content:"";position:absolute;left:0;top:.46em;width:7px;height:7px;border-radius:50%;background:#F58CC0}
 .nota{grid-area:nota;position:relative;z-index:1;background:#fff;border-radius:24px;padding:20px 34px 28px;font-family:var(--ios);color:#1c1c1e;box-shadow:0 18px 44px rgba(40,70,110,.2)}
 .nota-voltar{display:flex;align-items:center;gap:4px;color:#E0A100;font-size:.95rem;font-weight:600;margin-bottom:10px}
 .nota h2{font-family:var(--ios);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;letter-spacing:-.04em;color:#111;margin-bottom:14px}
@@ -142,7 +164,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em;color:var
 .nota p{font-size:.98rem;line-height:1.6;margin-bottom:14px}
 .nota p:last-child{margin-bottom:0}
 .nota p b{font-weight:700}
-.mapa{grid-area:mapa;justify-self:center;width:74%;position:relative;z-index:1;display:block;aspect-ratio:16/10;border-radius:24px;overflow:hidden;border:5px solid #fff;background:#EEF0E6;box-shadow:0 18px 44px rgba(40,70,110,.22);font-family:var(--ios);text-decoration:none;container-type:inline-size}
+.mapa{grid-area:mapa;justify-self:end;width:74%;position:relative;z-index:1;display:block;aspect-ratio:16/10;border-radius:24px;overflow:hidden;border:5px solid #fff;background:#EEF0E6;box-shadow:0 18px 44px rgba(40,70,110,.22);font-family:var(--ios);text-decoration:none;container-type:inline-size}
 .mapa>svg{position:absolute;inset:0;width:100%;height:100%;max-width:none}
 .mapa-lado{position:absolute;left:2.5cqw;top:2.5cqw;bottom:2.5cqw;width:31%;background:rgba(248,248,250,.94);border-radius:3cqw;padding:3cqw 2.6cqw;color:#1c1c1e;box-shadow:0 6px 20px rgba(0,0,0,.1)}
 .mapa-bolas{display:flex;gap:1.3cqw;margin-bottom:3.2cqw}
@@ -371,13 +393,17 @@ footer.site :focus-visible{outline-color:var(--amarelo)}
   .nav-links.open{display:flex}
   .nav-links a{padding:14px 16px;font-size:1rem}
   .contact-grid{grid-template-columns:1fr;gap:36px}
-  .about-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"foto" "nota" "mapa";gap:28px}
-  .about-vazio,.rota{display:none}
+  .about-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"foto" "nota" "skills" "boneca" "mapa";gap:28px}
+  .about-boneca{grid-area:boneca;justify-self:center;width:160px;margin:0}
+  .rota{display:none}
+  .skills{width:100%;max-width:440px;justify-self:center}
+  .janela:nth-child(1){margin-right:10px}
+  .janela:nth-child(2){margin-left:10px}
   .maps-icone{right:-8px;top:-30px;width:64px;height:64px}
   .nota{padding:18px 22px 24px}
-  .mapa{aspect-ratio:4/3;width:88%}
+  .mapa{aspect-ratio:4/3;width:88%;justify-self:center}
   .mapa-lado{top:auto;width:auto;padding:3cqw 4cqw}
-  .mapa-lado ul,.mapa-bolas{display:none}
+  .mapa-lado ul,.mapa-lado .mapa-bolas{display:none}
   .mapa-lado strong{font-size:6cqw}
   .mapa-lado small{font-size:3.4cqw;margin:0}
   .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"titulo" "palco" "acoes";row-gap:20px;text-align:center}
@@ -519,7 +545,52 @@ footer.site :focus-visible{outline-color:var(--amarelo)}
       <p>Fora das telas, sou casada com outra mulher, mãe de 9 gatos (a maioria resgatados) e 2 cachorros, apaixonada por cultura pop, literatura e por aprender coisas novas. Sou vaidosa e, depois da bariátrica, emagreci mais de 35 kg, uma jornada que também faz parte de quem eu sou.</p>
       <p>Crio conteúdo para diversos nichos. Se você procura algo com personalidade, vamos criar juntos!</p>
     </article>
-    <div class="about-vazio" aria-hidden="true"></div>
+    <div class="skills">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="janela-icones" viewBox="0 0 230 20" fill="none" stroke="#7c7c80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="15" height="12" rx="2"/><path d="M7 4v12"/>
+          <path d="M33 5l-5 5 5 5"/>
+          <path d="M55 6h10M55 10h10M55 14h10M51 6h.1M51 10h.1M51 14h.1" stroke="#c2c2c7"/>
+          <rect x="75" y="1" width="21" height="18" rx="4" fill="#ededf0" stroke="none"/><path d="M80 5h4v4h-4zM87 5h4v4h-4zM80 11h4v4h-4zM87 11h4v4h-4z" stroke-width="1.2"/>
+          <path d="M108 6h11M111 6V4h5v2M110 6l1 10h5l1-10"/>
+          <path d="M129 2v16" stroke="#e0e0e4"/>
+          <path d="M147 5h-6v11h11v-6M146 11l8-8"/>
+          <path d="M169 12l-2 2a2.8 2.8 0 0 1-4-4l3-3a2.8 2.8 0 0 1 4 0M168 9l2-2a2.8 2.8 0 0 1 4 4l-3 3a2.8 2.8 0 0 1-4 0"/>
+          <path d="M193 6l4 4-4 4M199 6l4 4-4 4"/>
+          <circle cx="219" cy="9" r="5"/><path d="M223 13l4 4"/>
+        </symbol>
+      </svg>
+      <div class="janela reveal">
+        <div class="janela-barra" aria-hidden="true">
+          <div class="mapa-bolas"><i></i><i></i><i></i></div>
+          <svg viewBox="0 0 230 20"><use href="#janela-icones"/></svg>
+        </div>
+        <div class="janela-corpo">
+          <h3><span class="selecao">Hard Skills<i></i></span></h3>
+          <ul>
+          <li>Edição de vídeo</li>
+          <li>Direção criativa / estética visual</li>
+          <li>Desenvolvimento de roteiros</li>
+          </ul>
+        </div>
+      </div>
+      <div class="janela reveal">
+        <div class="janela-barra" aria-hidden="true">
+          <div class="mapa-bolas"><i></i><i></i><i></i></div>
+          <svg viewBox="0 0 230 20"><use href="#janela-icones"/></svg>
+        </div>
+        <div class="janela-corpo">
+          <h3><span class="selecao">Soft Skills<i></i></span></h3>
+          <ul>
+          <li>Criatividade consistente</li>
+          <li>Facilidade para comunicar de forma simples</li>
+          <li>Atenção aos detalhes visuais</li>
+          <li>Capacidade de criar conexão sem exageros</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <img class="about-boneca reveal" src="images/boneca-look.webp" alt="Ilustração animada de Gislaine posando com look azul xadrez" width="300" height="646" loading="lazy" decoding="async">
     <a class="mapa reveal" href="https://www.google.com/maps/place/Gua%C3%ADra+-+PR" target="_blank" rel="noopener" aria-label="Minha localização: Guaíra, Paraná, Brasil. Abrir no mapa">
       <!-- Mapa ilustrado da região de Guaíra -->
       <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
