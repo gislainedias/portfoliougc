@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#FBF6EE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Poppins:ital,wght@0,400;0,500;0,600;1,500&family=Berkshire+Swash&family=Pixelify+Sans:wght@600;700&family=Anton&family=Pinyon+Script&family=Kalam:wght@400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Poppins:ital,wght@0,400;0,500;0,600;1,500&family=Berkshire+Swash&family=Pixelify+Sans:wght@600;700&family=Anton&family=Pinyon+Script&family=Kalam:wght@400;700&family=Inter:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
@@ -189,7 +189,6 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em;color:var
 .dest-capa{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:var(--tinta);cursor:pointer;display:block}
 .dest-capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dest-capa:hover .play{transform:translate(-50%,-50%) scale(1.08)}
-.work-card .ph{overflow:hidden}
 /* Player do YouTube ampliado e ancorado embaixo: a barra de título/Shorts que o YouTube desenha no topo fica fora da vista */
 iframe.ytp{position:absolute;inset:0;width:100%;height:100%;border:0;transform:scale(1.17);transform-origin:50% 100%}
 .dest-fallback{position:absolute;inset:0;display:block;background:linear-gradient(160deg,#F3C6D3,#DAC3DF);text-decoration:none;color:var(--tinta)}
@@ -212,23 +211,26 @@ iframe.ytp{position:absolute;inset:0;width:100%;height:100%;border:0;transform:s
 .nicho-pill:hover span{opacity:.9}
 .nicho-pill.active img{transform:translateY(-5px) scale(1.08);filter:drop-shadow(0 8px 12px rgba(142,27,58,.4))}
 .nicho-pill.active span{opacity:1;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--amarelo);text-decoration-thickness:3px}
-.nicho-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px}
-.nicho-head h3{font-size:1.3rem;font-weight:700;color:var(--vinho)}
+/* Cada nicho em uma fileira: título, frase, setas e vídeos */
+.nicho-bloco{margin-top:52px;scroll-margin-top:calc(var(--nav-h) + 16px)}
+.nicho-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px}
+.nicho-head h3{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:700;color:var(--tinta)}
+.nicho-head p{font-size:.95rem;color:var(--muted);margin-top:2px}
 .nicho-nav{display:flex;gap:8px;flex:none}
-.nicho-nav button{width:40px;height:40px;border-radius:50%;background:var(--creme);border:1.5px solid var(--vinho);color:var(--vinho);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
-.nicho-nav button:hover{background:var(--vinho);color:var(--creme)}
-.nicho-nav button:disabled{opacity:.35;cursor:default;background:var(--creme);color:var(--vinho)}
-.carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 14px;scrollbar-width:none}
+.nicho-nav button{width:44px;height:44px;border-radius:50%;background:transparent;border:1.5px solid var(--tinta);color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.nicho-nav button:hover:not(:disabled){background:var(--tinta);color:var(--creme)}
+.nicho-nav button:disabled{opacity:.28;cursor:default}
+.carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;scrollbar-width:none}
 .carousel::-webkit-scrollbar{display:none}
-.work-card{flex:0 0 auto;width:220px;scroll-snap-align:start;border:none;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left;display:block}
-.work-card .ph{aspect-ratio:9/16;position:relative}
-.work-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--tinta)}
+.work-card{flex:0 0 calc((100% - 64px)/5);min-width:190px;scroll-snap-align:start;border:none;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left;display:block}
+.work-card .ph{aspect-ratio:9/16;border:0;border-radius:16px}
+.work-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--tinta);transition:transform .35s}
+.work-card:hover .work-thumb{transform:scale(1.04)}
 .work-card iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.work-card .play{width:56px;height:56px}
-.work-card .play svg{width:20px;height:20px}
-.work-info{padding:12px 14px 14px}
-.work-info p{font-size:.88rem;color:var(--tinta);font-weight:500}
-.tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--vinho);margin-bottom:4px}
+.work-card .play{width:52px;height:52px;background:rgba(255,255,255,.78);box-shadow:none}
+.work-card .play svg{width:18px;height:18px}
+.work-nome{position:absolute;left:0;right:0;bottom:0;padding:46px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-family:var(--head);font-weight:800;font-size:.8rem;line-height:1.3;letter-spacing:.08em;text-transform:uppercase}
+.work-nome small{display:block;font-family:var(--body);font-weight:600;font-size:.66rem;opacity:.85}
 
 /* Janelinhas estilo Y2K/girlie — usadas em várias seções do site */
 .win{display:flex;flex-direction:column;background:var(--creme);border:2px solid var(--tinta);border-radius:20px;overflow:hidden;box-shadow:6px 6px 0 var(--tinta);transition:transform .25s,box-shadow .25s}
@@ -424,8 +426,8 @@ footer.site :focus-visible{outline-color:var(--amarelo)}
 }
 @media (max-width:560px){
   .serv-grid{grid-template-columns:1fr}
-  .work-card{width:160px}
-  .nicho-head h3{font-size:1.1rem}
+  .work-card{flex-basis:62%;min-width:0}
+  .nicho-bloco{margin-top:40px}
   .hero-stats{gap:8px;font-size:.9rem}
   .cta-row .btn{width:100%}
   .form{padding:24px 18px}
@@ -654,18 +656,7 @@ footer.site :focus-visible{outline-color:var(--amarelo)}
     <h2 class="sr-only">Trabalhos por nicho</h2>
     <img class="trab-titulo reveal" src="images/trabalhos-titulo.png" alt="Tem um produto bom aí? Vamos fazer ele ser visto. Do tech ao beauty, cada nicho ganha um jeito próprio de contar. Deslize e descubra." width="1566" height="916">
     <div class="nicho-pills reveal" id="nichoPills"></div>
-    <div class="nicho-head">
-      <h3 id="nichoTitulo"></h3>
-      <div class="nicho-nav">
-        <button type="button" id="trabPrev" aria-label="Trabalhos anteriores">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <button type="button" id="trabNext" aria-label="Próximos trabalhos">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-      </div>
-    </div>
-    <div class="carousel" id="trabCarousel" tabindex="0" aria-label="Trabalhos do nicho selecionado, arraste para o lado para ver mais"></div>
+    <div id="nichoBlocos"></div>
   </div>
 </section>
 
@@ -839,18 +830,19 @@ const DESTAQUES = [
     titulo: "Tech Canvas para App" }
 ];
 
-/* Nichos que atendo. Clicar em um botão mostra só os trabalhos daquele nicho.
+/* Nichos que atendo. Cada um vira uma fileira de vídeos; clicar na pastinha leva até ela.
    id   = precisa ser igual ao campo "nicho" dos trabalhos abaixo.
-   nome = texto mostrado no botão e no título. */
+   nome  = texto mostrado na pastinha e no título.
+   frase = linha que aparece embaixo do título. */
 const NICHOS = [
-  { id: "tech", nome: "Tech & Apps" },
-  { id: "casa", nome: "Casa" },
-  { id: "maquiagem", nome: "Maquiagem" },
-  { id: "autocuidado", nome: "Autocuidado" },
-  { id: "perfumaria", nome: "Perfumaria" },
-  { id: "skincare", nome: "Skincare" },
-  { id: "cabelo", nome: "Cabelo" },
-  { id: "moda", nome: "Moda e Acessórios" }
+  { id: "tech", nome: "Tech & Apps", frase: "Tecnologia explicada como conversa de amiga." },
+  { id: "casa", nome: "Casa", frase: "O antes e depois que convence." },
+  { id: "maquiagem", nome: "Maquiagem", frase: "Textura, cor e acabamento bem de perto." },
+  { id: "autocuidado", nome: "Autocuidado", frase: "Um momento seu, mostrado de verdade." },
+  { id: "perfumaria", nome: "Perfumaria", frase: "Fragrâncias que dá para imaginar pela tela." },
+  { id: "skincare", nome: "Skincare", frase: "Rotina real, pele real." },
+  { id: "cabelo", nome: "Cabelo", frase: "Do frasco ao resultado nos fios." },
+  { id: "moda", nome: "Moda e Acessórios", frase: "Looks e detalhes que dão vontade de usar." }
 ];
 
 /* Trabalhos, organizados por nicho. Cada vídeo toca embutido (iframe do YouTube) ao clicar,
@@ -1030,57 +1022,77 @@ $("#destStage").addEventListener("click", e => {
 });
 
 
-/* Trabalhos: um carrossel por nicho. Capa real do YouTube; clique troca a capa pelo player embutido. */
+/* Trabalhos: uma fileira por nicho. Capa real do YouTube; clique troca a capa pelo player embutido. */
 const iconePlayPeq = '<span class="play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
 function cartaoTrabalho(t) {
   return `
-  <button type="button" class="work-card win" data-video-id="${esc(t.videoId)}" data-titulo="${esc(t.titulo)}" aria-label="Assistir: ${esc(t.titulo)}">
-    ${winBar}
+  <button type="button" class="work-card" data-video-id="${esc(t.videoId)}" data-titulo="${esc(t.titulo)}" aria-label="Assistir: ${esc(t.titulo)}">
     <div class="ph">
       <img class="work-thumb" src="https://i.ytimg.com/vi/${esc(t.videoId)}/hqdefault.jpg" alt="Capa do vídeo: ${esc(t.titulo)}" loading="lazy">
       ${iconePlayPeq}
+      <span class="work-nome">${esc(t.titulo)}<small>UGC</small></span>
     </div>
-    <div class="work-info"><p>${esc(t.titulo)}</p></div>
   </button>`;
 }
-const trabCarousel = $("#trabCarousel"), nichoTitulo = $("#nichoTitulo"), trabPrev = $("#trabPrev"), trabNext = $("#trabNext");
-let nichoAtivo = NICHOS[0].id;
+const nichoBlocos = $("#nichoBlocos"), nichoPills = $("#nichoPills");
+const seta = d => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const rolar = (carrossel, sentido) => carrossel.scrollBy({ left: sentido * carrossel.clientWidth * 0.8, behavior: reduzir ? "auto" : "smooth" });
 
-$("#nichoPills").innerHTML = NICHOS.map(n => `
-  <button type="button" class="nicho-pill" data-nicho="${esc(n.id)}">
-    <img src="images/icone-pasta-nicho.png" alt="" width="842" height="746">
-    <span>${esc(n.nome)}</span>
-  </button>`).join("");
-
-function mostrarNicho(id) {
-  nichoAtivo = id;
-  const nicho = NICHOS.find(n => n.id === id);
-  const trabalhosDoNicho = TRABALHOS.filter(t => t.nicho === id);
-  nichoTitulo.textContent = `${nicho.nome} (${trabalhosDoNicho.length})`;
-  trabCarousel.innerHTML = trabalhosDoNicho.map(cartaoTrabalho).join("");
-  trabCarousel.scrollTo({ left: 0 });
-  $("#nichoPills").querySelectorAll(".nicho-pill").forEach(p => p.classList.toggle("active", p.dataset.nicho === id));
+/* Deixa a seta apagada quando não há mais para onde rolar */
+function atualizarSetas(carrossel) {
+  const [antes, depois] = carrossel.closest(".nicho-bloco").querySelectorAll(".nicho-nav button");
+  antes.disabled = carrossel.scrollLeft <= 2;
+  depois.disabled = carrossel.scrollLeft >= carrossel.scrollWidth - carrossel.clientWidth - 2;
 }
-$("#nichoPills").addEventListener("click", e => {
+
+function montarNichos() {
+  const comVideo = NICHOS.filter(n => TRABALHOS.some(t => t.nicho === n.id));
+  nichoPills.innerHTML = comVideo.map(n => `
+    <button type="button" class="nicho-pill" data-nicho="${esc(n.id)}">
+      <img src="images/icone-pasta-nicho.png" alt="" width="842" height="746">
+      <span>${esc(n.nome)}</span>
+    </button>`).join("");
+  nichoBlocos.innerHTML = comVideo.map(n => `
+    <div class="nicho-bloco" id="nicho-${esc(n.id)}" data-nicho="${esc(n.id)}">
+      <div class="nicho-head">
+        <div><h3>${esc(n.nome)}</h3><p>${esc(n.frase)}</p></div>
+        <div class="nicho-nav">
+          <button type="button" data-sentido="-1" aria-label="Vídeos anteriores de ${esc(n.nome)}">${seta("M15 18l-6-6 6-6")}</button>
+          <button type="button" data-sentido="1" aria-label="Próximos vídeos de ${esc(n.nome)}">${seta("M9 6l6 6-6 6")}</button>
+        </div>
+      </div>
+      <div class="carousel" tabindex="0" aria-label="Vídeos de ${esc(n.nome)}, arraste para o lado para ver mais">
+        ${TRABALHOS.filter(t => t.nicho === n.id).map(cartaoTrabalho).join("")}
+      </div>
+    </div>`).join("");
+  nichoBlocos.querySelectorAll(".carousel").forEach(c => {
+    c.addEventListener("scroll", () => atualizarSetas(c), { passive: true });
+    atualizarSetas(c);
+  });
+}
+
+/* Pastinha: rola a página até a fileira daquele nicho */
+nichoPills.addEventListener("click", e => {
   const b = e.target.closest(".nicho-pill"); if (!b) return;
-  mostrarNicho(b.dataset.nicho);
+  nichoPills.querySelectorAll(".nicho-pill").forEach(p => p.classList.toggle("active", p === b));
+  document.getElementById("nicho-" + b.dataset.nicho).scrollIntoView({ behavior: reduzir ? "auto" : "smooth", block: "start" });
 });
-/* Setas: rolam uma "página" por clique */
-trabPrev.addEventListener("click", () => trabCarousel.scrollBy({ left: -trabCarousel.clientWidth * 0.8, behavior: reduzir ? "auto" : "smooth" }));
-trabNext.addEventListener("click", () => trabCarousel.scrollBy({ left: trabCarousel.clientWidth * 0.8, behavior: reduzir ? "auto" : "smooth" }));
-/* Setas do teclado também navegam quando o carrossel está focado */
-trabCarousel.addEventListener("keydown", e => {
-  if (e.key === "ArrowRight") { trabCarousel.scrollBy({ left: trabCarousel.clientWidth * 0.8, behavior: reduzir ? "auto" : "smooth" }); }
-  if (e.key === "ArrowLeft") { trabCarousel.scrollBy({ left: -trabCarousel.clientWidth * 0.8, behavior: reduzir ? "auto" : "smooth" }); }
-});
-/* Clique no card: troca a capa pelo player do YouTube embutido e toca, sem sair do portfólio */
-trabCarousel.addEventListener("click", e => {
+nichoBlocos.addEventListener("click", e => {
+  const botao = e.target.closest(".nicho-nav button");
+  if (botao) { rolar(botao.closest(".nicho-bloco").querySelector(".carousel"), Number(botao.dataset.sentido)); return; }
+  /* Clique no card: troca a capa pelo player do YouTube embutido e toca, sem sair do portfólio */
   const card = e.target.closest(".work-card"); if (!card || card.querySelector("iframe")) return;
-  const id = card.dataset.videoId, titulo = card.dataset.titulo;
-  registrarPlay(id, nichoAtivo);
-  card.querySelector(".ph").innerHTML = iframeYoutube(id, titulo);
+  registrarPlay(card.dataset.videoId, card.closest(".nicho-bloco").dataset.nicho);
+  card.querySelector(".ph").innerHTML = iframeYoutube(card.dataset.videoId, card.dataset.titulo);
 });
-mostrarNicho(nichoAtivo);
+/* Setas do teclado também navegam quando o carrossel está focado */
+nichoBlocos.addEventListener("keydown", e => {
+  const c = e.target.closest(".carousel"); if (!c) return;
+  if (e.key === "ArrowRight") rolar(c, 1);
+  if (e.key === "ArrowLeft") rolar(c, -1);
+});
+window.addEventListener("resize", () => nichoBlocos.querySelectorAll(".carousel").forEach(atualizarSetas));
+montarNichos();
 
 /* Serviços: pastas de arquivo com a foto saindo de dentro */
 const RABISCOS = [
@@ -1328,7 +1340,7 @@ if (window.db) {
       });
       if (!lista.length) return;
       TRABALHOS = lista;
-      mostrarNicho(nichoAtivo);
+      montarNichos();
     }, () => {});
 }
 
