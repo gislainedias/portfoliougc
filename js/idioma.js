@@ -47,7 +47,7 @@
     /* Destaques */
     "Conteúdos de destaque": "Featured content",
     "views no reels": "reel views",
-    "+900 curtidas · +180 salvamentos": "+900 likes · +180 saves",
+    "+1100 curtidas · +500 salvamentos": "+1100 likes · +500 saves",
     "Vídeo para topo de funil (Ads) - perfumaria": "Top-of-funnel video (Ads) - fragrance",
     "Vídeo orgânico de moda": "Organic fashion video",
     "Tech Canvas para App": "Tech Canvas for an app",
